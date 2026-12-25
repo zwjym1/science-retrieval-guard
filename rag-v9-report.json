@@ -1,0 +1,280 @@
+{
+  "version": "v9 headline: lexical(8)+hybrid/NLI(8) logistic gate, CRAG tiers",
+  "dataset": "SciFact EMNLP2020 CC BY-NC 2.0, 5183 abstracts, 1409 expert claims; train809 fit/CV, dev300 eval",
+  "feature_names": [
+    "lex_bm25",
+    "lex_cov",
+    "lex_wcov",
+    "lex_margin",
+    "lex_ratio",
+    "lex_bestsent",
+    "lex_qlen",
+    "lex_wcov2",
+    "dense1",
+    "dense_margin",
+    "bm25_1",
+    "nli_entail_best",
+    "nli_contra_best",
+    "nli_neutral_best",
+    "nli_entail_2nd",
+    "entail_minus_contra"
+  ],
+  "cv_train": {
+    "acc": 0.712,
+    "wilson95": [
+      0.68,
+      0.742
+    ],
+    "precision": 0.874,
+    "recall": 0.63,
+    "F0.5": 0.811,
+    "F1": 0.732,
+    "TP": 318,
+    "FP": 46,
+    "FN": 187,
+    "TN": 258,
+    "fp_rate_noinfo": 0.151,
+    "over_refusal": 0.37,
+    "coverage_answer_rate": 0.45
+  },
+  "l2": 0.001,
+  "threshold_from_train_cv": 0.7,
+  "dev_headline": {
+    "acc": 0.673,
+    "wilson95": [
+      0.618,
+      0.724
+    ],
+    "precision": 0.841,
+    "recall": 0.59,
+    "F0.5": 0.775,
+    "F1": 0.694,
+    "TP": 111,
+    "FP": 21,
+    "FN": 77,
+    "TN": 91,
+    "fp_rate_noinfo": 0.188,
+    "over_refusal": 0.41,
+    "coverage_answer_rate": 0.44
+  },
+  "baseline_always_answer_acc": 0.627,
+  "baseline_always_refuse_acc": 0.373,
+  "tradeoff_curve_dev_display_only": [
+    {
+      "threshold": 0.3,
+      "precision": 0.697,
+      "recall": 0.931,
+      "fp_rate_noinfo": 0.679,
+      "coverage_answer_rate": 0.837,
+      "acc": 0.703
+    },
+    {
+      "threshold": 0.4,
+      "precision": 0.733,
+      "recall": 0.846,
+      "fp_rate_noinfo": 0.518,
+      "coverage_answer_rate": 0.723,
+      "acc": 0.71
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.789,
+      "recall": 0.777,
+      "fp_rate_noinfo": 0.348,
+      "coverage_answer_rate": 0.617,
+      "acc": 0.73
+    },
+    {
+      "threshold": 0.6,
+      "precision": 0.836,
+      "recall": 0.707,
+      "fp_rate_noinfo": 0.232,
+      "coverage_answer_rate": 0.53,
+      "acc": 0.73
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.841,
+      "recall": 0.59,
+      "fp_rate_noinfo": 0.188,
+      "coverage_answer_rate": 0.44,
+      "acc": 0.673
+    },
+    {
+      "threshold": 0.8,
+      "precision": 0.864,
+      "recall": 0.473,
+      "fp_rate_noinfo": 0.125,
+      "coverage_answer_rate": 0.343,
+      "acc": 0.623
+    }
+  ],
+  "ablations_same_protocol": [
+    {
+      "name": "lexical_only(=v2特征)",
+      "cv_F0.5": 0.811,
+      "threshold": 0.65,
+      "dev": {
+        "acc": 0.673,
+        "wilson95": [
+          0.618,
+          0.724
+        ],
+        "precision": 0.831,
+        "recall": 0.601,
+        "F0.5": 0.772,
+        "F1": 0.698,
+        "TP": 113,
+        "FP": 23,
+        "FN": 75,
+        "TN": 89,
+        "fp_rate_noinfo": 0.205,
+        "over_refusal": 0.399,
+        "coverage_answer_rate": 0.453
+      }
+    },
+    {
+      "name": "hybrid_nli_only(=v8特征)",
+      "cv_F0.5": 0.747,
+      "threshold": 0.55,
+      "dev": {
+        "acc": 0.653,
+        "wilson95": [
+          0.598,
+          0.705
+        ],
+        "precision": 0.733,
+        "recall": 0.702,
+        "F0.5": 0.727,
+        "F1": 0.717,
+        "TP": 132,
+        "FP": 48,
+        "FN": 56,
+        "TN": 64,
+        "fp_rate_noinfo": 0.429,
+        "over_refusal": 0.298,
+        "coverage_answer_rate": 0.6
+      }
+    }
+  ],
+  "calibration_bins_dev": [
+    {
+      "bin": "0.0-0.2",
+      "n": 20,
+      "mean_score": 0.145,
+      "actual_answerable_rate": 0.1
+    },
+    {
+      "bin": "0.2-0.4",
+      "n": 63,
+      "mean_score": 0.304,
+      "actual_answerable_rate": 0.429
+    },
+    {
+      "bin": "0.4-0.6",
+      "n": 58,
+      "mean_score": 0.498,
+      "actual_answerable_rate": 0.448
+    },
+    {
+      "bin": "0.6-0.8",
+      "n": 56,
+      "mean_score": 0.695,
+      "actual_answerable_rate": 0.786
+    },
+    {
+      "bin": "0.8-1.0",
+      "n": 103,
+      "mean_score": 0.918,
+      "actual_answerable_rate": 0.864
+    }
+  ],
+  "latency_lexical_ms_per_claim_measured": 40.79,
+  "error_examples": {
+    "false_positives_top5": [
+      {
+        "id": 354,
+        "claim": "Downregulation and mislocalization of Scribble prevents cell transformation and mammary tumorigenesis.",
+        "gold": false,
+        "score": 0.976,
+        "pred_answer": true,
+        "tier": "correct_answer"
+      },
+      {
+        "id": 410,
+        "claim": "Febrile seizures increase the threshold for development of epilepsy.",
+        "gold": false,
+        "score": 0.945,
+        "pred_answer": true,
+        "tier": "correct_answer"
+      },
+      {
+        "id": 303,
+        "claim": "DMRT1 is a sex-determining gene that is epigenetically regulated by the MHM region.",
+        "gold": false,
+        "score": 0.936,
+        "pred_answer": true,
+        "tier": "correct_answer"
+      },
+      {
+        "id": 232,
+        "claim": "Cataract and trachoma are the primary cause of blindness in Southern Sudan.",
+        "gold": false,
+        "score": 0.917,
+        "pred_answer": true,
+        "tier": "correct_answer"
+      },
+      {
+        "id": 907,
+        "claim": "PGE 2 promotes intestinal tumor growth by altering the expression of tumor suppressing and DNA repair genes.",
+        "gold": false,
+        "score": 0.896,
+        "pred_answer": true,
+        "tier": "correct_answer"
+      }
+    ],
+    "false_negatives_top5": [
+      {
+        "id": 967,
+        "claim": "Pretreatment with the Arp2/3 inhibitor CK-666 affects lamelliopodia formation.",
+        "gold": true,
+        "score": 0.131,
+        "pred_answer": false,
+        "tier": "incorrect_refuse"
+      },
+      {
+        "id": 1140,
+        "claim": "Taking 400mg of α-tocopheryl acetate helps to prevent prostate cancer.",
+        "gold": true,
+        "score": 0.166,
+        "pred_answer": false,
+        "tier": "incorrect_refuse"
+      },
+      {
+        "id": 619,
+        "claim": "Increased vessel density along with a reduction in fibrosis decreases the efficacy of chemotherapy treatments.",
+        "gold": true,
+        "score": 0.21,
+        "pred_answer": false,
+        "tier": "incorrect_refuse"
+      },
+      {
+        "id": 578,
+        "claim": "In mouse models, the loss of CSF1R facilitates MOZ-TIF2-induced leuekmogenesis.",
+        "gold": true,
+        "score": 0.226,
+        "pred_answer": false,
+        "tier": "incorrect_refuse"
+      },
+      {
+        "id": 598,
+        "claim": "Incidence rates of cervical cancer have increased due to nationwide screening programs based primarily on cytology to detect uterine cervical cancer.",
+        "gold": true,
+        "score": 0.237,
+        "pred_answer": false,
+        "tier": "incorrect_refuse"
+      }
+    ]
+  },
+  "disclosure": "dev 在 v1 已看过，非全新未污染留出；阈值/正则只由 train CV 定；test 无标签未评；无真实用户"
+}

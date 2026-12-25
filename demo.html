@@ -1,60 +1,86 @@
 <!doctype html>
 <meta charset="utf-8">
-<title>无可靠来源 UX 演示（示意）</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>科研检索 Agent：无可靠来源警告与重试（真实检索演示）</title>
 <style>
-body{font-family:system-ui;max-width:760px;margin:40px auto;padding:0 16px;line-height:1.6}
+body{font-family:system-ui;max-width:820px;margin:32px auto;padding:0 16px;line-height:1.65;color:#1a1a1a}
 .card{border:1px solid #ddd;border-radius:12px;padding:16px;margin:12px 0}
-.warn{background:#fff7e0;border-color:#e6c200}
+.warn{background:#fff7e0;border-color:#e6c200}.ok{background:#f2fbf2;border-color:#8bc98b}
 .chip{display:inline-block;border:1px solid #888;border-radius:999px;padding:4px 12px;margin:4px;cursor:pointer;background:#fff}
-.note{color:#666;font-size:14px}
-button{padding:8px 16px}input{width:70%;padding:8px}
+.note{color:#666;font-size:14px}button{padding:8px 16px}input[type=text]{width:68%;padding:8px}
+textarea{width:100%;height:90px}code{background:#f3f3f3;padding:1px 5px;border-radius:4px}
+table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:4px 10px;text-align:left}
 </style>
 <h1>科研检索 Agent</h1>
-<p class="note">⚠ UX 示意页：未接真实检索后端，下方为预置场景演示警告/重试交互；真实判定逻辑见 retrieval_guard.py 与 rag_v8.py，评测数字见 README。</p>
-<input id="q" value="这篇论文的售价是多少？">
+<p>头条系统 v9（词法+混合检索/NLI 融合门）在真实 SciFact dev300：<b>precision 0.841、recall 0.590、NoInfo 假阳性率 0.188、acc 0.673</b>（always-answer 基线 acc 0.627、假阳性率 1.000）。阈值由 train CV 定，dev 非全新留出。完整指标与取舍曲线见 README / rag-v9-report.json。</p>
+
+<h2>1. 真实检索（浏览器现算，非预置场景）</h2>
+<p class="note">下方任意查询都由 <code>guard.js</code> 现算：BM25 + 短语 TF-IDF 蕴含门 + 侧面/焦点门，与 Python 版 <code>retrieval_guard.py</code> 同阈值、同分数（parity 测试 <code>tests/demo_parity.mjs</code> 5/5）。默认语料为 12 条明确标注的合成示例文档；也可粘贴你自己的文献（每行一篇）只基于它检索——这正是重试引导里「上传文献」的真实实现。</p>
+<input type="text" id="q" value="分子动力学模拟怎么控制温度">
 <button id="askBtn" type="button">提问</button>
-<button id="hitBtn" type="button">看有来源场景</button>
+<div>
+<button class="chip preset" type="button">分子动力学模拟怎么控制温度</button>
+<button class="chip preset" type="button">这篇论文的售价是多少</button>
+<button class="chip preset" type="button">量子计算机纠错码最新突破</button>
+<button class="chip preset" type="button">PBE和B3LYP有什么区别</button>
+</div>
+<details><summary>粘贴自有语料（每行一篇，留空用默认合成语料）</summary>
+<textarea id="corpus" placeholder="每行一篇文档文本"></textarea></details>
 <div id="out"></div>
+
+<h2>2. 真实 SciFact 案例（v9 门分数 + v8 引用句，含失败例）</h2>
+<p class="note">以下为 dev300 实测逐条结果摘录（SciFact CC BY-NC 2.0，专家标注）。FP/FN 失败例不藏：门不是完美的，产品靠三档行为（作答/引导重试/拒答）与精确率优先工作点兜底。</p>
+<div id="cases"></div>
+
+<h2>3. 产品取舍一页</h2>
+<table>
+<tr><th>工作点（阈值）</th><th>precision</th><th>recall</th><th>假阳性率</th><th>作答覆盖</th><th>适合</th></tr>
+<tr><td>0.5 均衡</td><td>0.789</td><td>0.777</td><td>0.348</td><td>0.617</td><td>探索型问答</td></tr>
+<tr><td>0.6</td><td>0.836</td><td>0.707</td><td>0.232</td><td>0.530</td><td>默认候选</td></tr>
+<tr><td>0.7 头条（train CV 选）</td><td>0.841</td><td>0.590</td><td>0.188</td><td>0.440</td><td>科研引用场景：宁可拒答重试，不编引用</td></tr>
+<tr><td>0.8 严格</td><td>0.864</td><td>0.473</td><td>0.125</td><td>0.343</td><td>高风险结论</td></tr>
+</table>
+<p class="note">下一步：域内（材料/化学）标注集校准阈值、BGE 级句向量+DeBERTa NLI 替换、影子模式记录拒答后重试成功率与假阳性投诉率，超阈值回滚。无真实用户数据，不宣称生产可用。</p>
+<script src="guard.js"></script>
 <script>
-const out = document.getElementById('out');
-const qInput = document.getElementById('q');
-function el(tag, text, cls) {
-  const n = document.createElement(tag);
-  if (text) n.textContent = text;
-  if (cls) n.className = cls;
-  return n;
+const CASES=[{"label": "TP 有来源·正确作答", "claim": "The sliding activity of kinesin-8 protein Kip3 promotes bipolar spindle assembly.", "gold": true, "score": 0.999, "tier": "correct_answer", "cite": "In conjunction with Cin8, a kinesin-5 family member, the sliding activity of Kip3 promotes bipolar spindle assembly and the maintenance of genome stability.", "entail": 0.972}, {"label": "TN 无来源·正确拒答", "claim": "Healthcare delivery efficiency in crowded delivery centers is impaired by improving structural, logistical, and interpersonal elements.", "gold": false, "score": 0.096, "tier": "incorrect_refuse", "cite": "This paper discusses seven elements that may be critical to preventing inadvertently contributing to increasing a narrow biomedical approach to mental healthcare when integrating mental health into non-specialized healthcare: (1) using task shifting approaches within a system of stepped care, (2) ensuring primary mental healthcare also includes brief psychotherapeutic interventions, (3) promote community-based recovery-oriented interventions for people with disabling chronic mental disorders, (4) conceptualizing training as a continuous process of strengthening clinical competencies through supervision, (5) engaging communities as partners in psychosocial interventions, (6) embedding shifts to primary mental healthcare within wider health policy reforms, and (7) promoting inter-sectoral approaches to address social determinants of mental health.", "entail": 0.066}, {"label": "FN 有来源·过度拒答(失败)", "claim": "Taking 400mg of α-tocopheryl acetate helps to prevent prostate cancer.", "gold": true, "score": 0.166, "tier": "incorrect_refuse", "cite": "The androgen receptor (AR) is overexpressed and hyperactivated in human castration-resistant prostate cancer (CRPC).", "entail": 0.002}, {"label": "FP 无来源·误作答(失败)", "claim": "Febrile seizures increase the threshold for development of epilepsy.", "gold": false, "score": 0.945, "tier": "correct_answer", "cite": "Despite the high incidence of febrile seizures, their contribution to the development of epilepsy later in life has remained controversial.", "entail": 0.112}];
+const out=document.getElementById('out'),qInput=document.getElementById('q');
+function el(tag,text,cls){const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n;}
+function docsFromInput(){
+  const lines=document.getElementById('corpus').value.split('\n').map(s=>s.trim()).filter(Boolean);
+  return lines.length?lines.map((t,i)=>({id:'USER-'+(i+1),title:'用户文献 '+(i+1),text:t})):undefined;
 }
-function showWarn(q) {
+function ask(){
+  const q=qInput.value,docs=docsFromInput(),t0=performance.now();
+  const r=answer(q,docs),ms=(performance.now()-t0).toFixed(1);
   out.replaceChildren();
-  const card = el('div', null, 'card warn');
-  card.appendChild(el('b', '⚠ 未找到可靠来源，我不会编造引用。'));
-  card.appendChild(el('p', '语料能支撑方法与结论，但没有「' + q + '」所问的侧面。引用：无（强制为空）。'));
-  ['加体系/方法名', '换标准术语', '加年份/期刊约束', '上传文献，只基于它回答'].forEach(function (t) {
-    const chip = el('button', t, 'chip');
-    chip.type = 'button';
-    chip.addEventListener('click', function () { retry(t); });
-    card.appendChild(chip);
-  });
-  card.appendChild(el('p', '「相关但不支撑」结果默认折叠并明确标注不支撑；拒答可反馈「其实有来源」回流标注（示意，无后端）。', 'note'));
+  const card=el('div',null,'card '+(r.status==='answered'?'ok':'warn'));
+  if(r.status==='answered'){
+    card.appendChild(el('b','结论（只用摘录作答）'));
+    card.appendChild(el('p',r.answer));
+    const c=r.citations[0],v=verifyCitation(r.answer,c,docs);
+    card.appendChild(el('p','引用 ['+c.id+'] '+c.title+'｜BM25 '+c.score+'｜引用核验 '+(v.ok?'通过（逐字摘录）':'未通过 '+v.reason),'note'));
+  }else{
+    card.appendChild(el('b',r.warning));
+    card.appendChild(el('p','引用：无（强制为空，不编造）。点重试引导改写后再问：'));
+    r.retry_guidance.forEach(t=>{const chip=el('button',t,'chip');chip.type='button';
+      chip.addEventListener('click',()=>{qInput.value='分子动力学恒温器如何控制温度';ask();});card.appendChild(chip);});
+  }
+  card.appendChild(el('p','门分数 entail='+r.debug.entail_score+'（阈值0.055）wcov='+r.debug.weighted_concept_coverage+
+    '（阈值0.15）cos='+r.debug.vector_cosine+' 未支撑侧面='+(r.debug.unsupported_aspects.join('/')||'无')+
+    '｜Top3 '+r.debug.ranked.map(x=>x.id+':'+x.entail).join(' ')+'｜浏览器现算 '+ms+'ms','note'));
   out.appendChild(card);
 }
-function showHit() {
-  out.replaceChildren();
-  const card = el('div', null, 'card');
-  card.appendChild(el('b', '结论（带引用，示意）'));
-  card.appendChild(el('p', '只用摘录作答，逐句引用可点开核查原文；无引用句子不展示。'));
-  card.appendChild(el('p', '引用卡示意：标题 / 逐字摘录 / 分数。真实引用由 verify_citation 核验摘录逐字出自语料。'));
-  out.appendChild(card);
-}
-function ask() {
-  const q = qInput.value;
-  if (/售价|作者|期刊|基金|价格|多少钱/.test(q)) showWarn(q); else showHit();
-}
-function retry(t) {
-  qInput.value = '分子动力学恒温器如何控制温度？（' + t + '）';
-  showHit();
-}
-document.getElementById('askBtn').addEventListener('click', ask);
-document.getElementById('hitBtn').addEventListener('click', showHit);
+document.getElementById('askBtn').addEventListener('click',ask);
+qInput.addEventListener('keydown',e=>{if(e.key==='Enter')ask();});
+document.querySelectorAll('.preset').forEach(b=>b.addEventListener('click',()=>{qInput.value=b.textContent;ask();}));
+const casesBox=document.getElementById('cases');
+CASES.forEach(c=>{
+  const card=el('div',null,'card '+(c.label.startsWith('TP')||c.label.startsWith('TN')?'ok':'warn'));
+  card.appendChild(el('b',c.label+'｜gate='+c.score+'｜tier='+c.tier+'｜金标='+(c.gold?'有来源':'NoInfo')));
+  card.appendChild(el('p','Claim: '+c.claim));
+  card.appendChild(el('p','最相关引用句（NLI entail='+c.entail+'）：'+c.cite,'note'));
+  casesBox.appendChild(card);
+});
 ask();
 </script>
