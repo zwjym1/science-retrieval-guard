@@ -1,4 +1,4 @@
-"""深势题 v8：参考优秀 RAG 项目重做（真实语料 + 真句向量 + 真 NLI）
+"""v8：参考优秀 RAG 项目重做（真实语料 + 真句向量 + 真 NLI）
 
 设计参考（借鉴范式，非抄代码）：
 - CRAG (Yan et al. 2024)：检索质量评估器三档 Correct/Ambiguous/Incorrect

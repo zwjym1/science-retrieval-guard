@@ -1,9 +1,8 @@
 # 产品 UX：无可靠来源不是死胡同
 
 ## 来源说明（题目从哪来）
-- 2026-12-25 深势科技高级产品总监在 Boss 直聘提出：结合 BeeAI 经验，用科研检索例子展示 Agent 找不到可靠来源时如何警告、引导重试，并用测试用例验证；可复用已有项目，附 GitHub/Gitee 仓链接。
-- 岗位：AI 产品实习生，北京，200–350 元/天（Boss 页面显示）。
-- 本包是针对该题目的可运行示例，不是生产系统；未发送前仅供审核。
+- 2026-12-25 AI 产品实习生面试题提出：结合 BeeAI 经验，用科研检索例子展示 Agent 找不到可靠来源时如何警告、引导重试，并用测试用例验证；可复用已有项目，附 GitHub/Gitee 仓链接。
+- 本仓是针对该题目的可运行示例，不是生产系统。
 
 ## 可核查链接
 - BeeAI 已合并 PR：https://github.com/i-am-bee/beeai-framework/pull/2179
@@ -11,7 +10,7 @@
 - WrenAI 二改增量：https://github.com/zwjym1/WrenAI/tree/main/examples/sql-task-diagnosis
 - SciFact 论文：https://aclanthology.org/2020.emnlp-main.609.pdf
 - SciFact 官方仓：https://github.com/allenai/scifact
-- 本题演示：`demo.html`（UX 示意，未接真实检索）；代码与评测见 README/CONTRIBUTION。
+- 本题演示：`demo.html`（UX 示意，未接真实检索；GitHub 网页端打开只显示源码，请下载后本地用浏览器打开）；代码与评测见 README/CONTRIBUTION。
 
 ## 用户流程（4 个状态）
 1. 提问：输入框提示「问一个可被文献支撑的问题」；可上传文献限定范围。

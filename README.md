@@ -1,6 +1,6 @@
 # 科研检索 Agent：无可靠来源时如何警告与引导重试
 
-> 题目来源、产品 UX、链接见 [PRODUCT_UX.md](PRODUCT_UX.md)；UX 示意演示 [demo.html](demo.html)（未接真实检索，见文件内标注）；贡献证据 [CONTRIBUTION.md](CONTRIBUTION.md)。
+> 题目来源、产品 UX、链接见 [PRODUCT_UX.md](PRODUCT_UX.md)；UX 示意演示 `demo.html`（未接真实检索，见文件内标注；GitHub 网页端打开只显示源码，请下载后本地用浏览器打开）；贡献证据 [CONTRIBUTION.md](CONTRIBUTION.md)。
 > 结论：无来源 → 警告 + 零引用 + 4 个重试 chip。真实 SciFact dev300：v8（混合检索+NLI 门）acc 0.670、precision 0.791、FP 率 0.286；v2（词法逻辑回归门）acc 0.673、precision 0.831、FP 率 0.205；always-answer 基线 0.627。各版本数字分开报，不拼版。
 
 ## 题目
@@ -17,7 +17,7 @@
 ## 验证（当前代码实测）
 - 测试 13 条全过：`python3 -m pytest tests/ -q`（需先装 pytest，见 requirements.txt；无 pytest 时可逐函数直跑 tests/test_retrieval_guard.py 里的 test_* 函数）。
 - 合成校准集 24 条：准确率 1.000、引用核验 16/16；去可靠性门消融 0.667——门是拒答质量主要来源。`python3 evaluate.py`
-- 合成留出集（每套 240 条，120 可答/120 不可答）：首跑 v1 0.808（对抗仅 0.20，失败保留）、v2 0.950、v3 0.883；修复后最终回归 v1 0.967、v2 0.975、v3 0.983，引用核验 117/117、115/115、117/117。首跑/中间报告归档在 `reports-archive/`，重跑脚本只覆盖根目录回归报告，不动归档。`python3 heldout.py / heldout2.py / heldout3.py`
+- 合成留出集（每套 240 条，120 可答/120 不可答）：首跑 v1 0.808（对抗仅 0.20，失败保留）、v2 0.950、v3 0.883；修复后最终回归 v1 0.967、v2 0.975、v3 0.983，引用核验 117/117、115/115、117/117。v2/v3 首跑与 v1 中间回归（0.946）报告归档在 `reports-archive/`（v1 首跑 0.808 原始报告未留存，仅数字与对抗 0.20 记录在归档文件 note 与本文）；重跑脚本只覆盖根目录回归报告，不动归档。`python3 heldout.py / heldout2.py / heldout3.py`
 - v4 压力集 100 条纯负例（未见侧面+新近域）：100/100 全拒答。`python3 heldout4_stress.py`
 - 合成集仅验方法，不代表真实文献性能；最终版无全新未污染留出集，如实披露。
 
@@ -43,9 +43,9 @@ python3 evaluate.py && python3 heldout.py && python3 heldout2.py && python3 held
 ```
 真实评测数据与模型不进仓（体积与 SciFact CC BY-NC 再分发限制），自行下载：
 - SciFact：https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz （sha256 `11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be`），解压到 `data-real/`（含 `data/corpus.jsonl` 等），然后 `python3 real_eval.py && python3 real_eval_v2.py`。
-- 句向量模型：Hugging Face `sentence-transformers/all-MiniLM-L6-v2` 的 ONNX 版，放到 `models/minilm/model.onnx` + `tokenizer.json`。
-- NLI 模型：Hugging Face `cross-encoder/nli-MiniLM2-L6-H768` 的 ONNX 版，放到 `models/nli-mini/model.onnx` + `tokenizer.json`（DeBERTa-v3-base 版因本机 CPU 成本作生产替换项，未用于 v8 数字）。
-- 然后 `python3 rag_v8.py`（首次会生成语料嵌入缓存 `models/corpus_emb.npy`）。
+- 句向量模型：Hugging Face `sentence-transformers/all-MiniLM-L6-v2` 仓内文件 `onnx/model_quint8_avx2.onnx`（约 22MB，v8 数字即此量化版）下载后改名为 `models/minilm/model.onnx`，同仓根目录 `tokenizer.json` 放到 `models/minilm/tokenizer.json`。不要用 `onnx/model.onnx`（fp32，约 86MB）或 avx512/arm64 量化版，数字会有小差异。
+- NLI 模型：Hugging Face `cross-encoder/nli-MiniLM2-L6-H768` 仓内文件 `onnx/model_quint8_avx2.onnx`（约 79MB）改名为 `models/nli-mini/model.onnx`，同仓根目录 `tokenizer.json` 放到 `models/nli-mini/tokenizer.json`（DeBERTa-v3-base 版因本机 CPU 成本作生产替换项，未用于 v8 数字）。
+- 然后 `python3 rag_v8.py`。首次冷跑要现算 5,183 篇语料嵌入 + train 809/dev 300 共 1,109 条 claim 的 NLI 特征（缓存 `models/corpus_emb.npy` 与 `rag-v8-features.json` 不进仓），普通 CPU 约需数分钟到数十分钟；`rag-v8-report.json` 里的 `runtime_sec: 2` 是缓存命中后的重跑耗时，不是冷跑耗时。
 
 ## 边界（诚实标注）
 合成语料 12 条示例文档非真实文献；真实集性能中等（acc 0.67 量级）；无真实用户、无生产部署。AI 生成代码初稿，本人定规则、逐项复核。
