@@ -1,0 +1,114 @@
+{
+  "version": "v8 hybrid BM25+MiniLM RRF + MiniLM2 NLI gate (CRAG/Self-RAG/ALCE 范式)",
+  "dataset": "SciFact EMNLP2020 CC BY-NC 2.0, 5183 abstracts, 1409 expert claims",
+  "models": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2 ONNX quint8",
+    "nli": "cross-encoder/nli-MiniLM2-L6-H768 ONNX quint8 (DeBERTa-v3-base 版因 CPU 成本保留为生产替换项)"
+  },
+  "train_cv_F0.5": 0.765,
+  "lambda": 0.01,
+  "threshold_frozen_from_train": 0.61,
+  "feature_names": [
+    "dense1",
+    "dense_margin",
+    "bm25_1",
+    "nli_entail_best",
+    "nli_contra_best",
+    "nli_neutral_best",
+    "nli_entail_2nd",
+    "entail_minus_contra"
+  ],
+  "weights": [
+    0.127,
+    0.098,
+    0.675,
+    0.635,
+    -0.263,
+    -0.349,
+    -0.204,
+    -0.378,
+    0.66
+  ],
+  "dev": {
+    "split": "claims_dev",
+    "n": 300,
+    "accuracy": 0.67,
+    "wilson95": [
+      0.615,
+      0.721
+    ],
+    "TP": 121,
+    "FP": 32,
+    "FN": 67,
+    "TN": 80,
+    "precision_answer": 0.791,
+    "recall_answerable": 0.644,
+    "false_positive_rate_noinfo": 0.286,
+    "over_refusal_rate": 0.356,
+    "citation_verbatim": "153/153",
+    "top_doc_is_gold_evidence_rate": 0.471,
+    "baseline_always_answer_accuracy": 0.627
+  },
+  "ablation_no_nli": {
+    "split": "dev_no_nli",
+    "n": 300,
+    "accuracy": 0.61,
+    "wilson95": [
+      0.554,
+      0.663
+    ],
+    "TP": 117,
+    "FP": 46,
+    "FN": 71,
+    "TN": 66,
+    "precision_answer": 0.718,
+    "recall_answerable": 0.622,
+    "false_positive_rate_noinfo": 0.411,
+    "over_refusal_rate": 0.378,
+    "citation_verbatim": "163/163",
+    "top_doc_is_gold_evidence_rate": 0.399,
+    "baseline_always_answer_accuracy": 0.627
+  },
+  "ablation_dense_only": {
+    "split": "dev_dense_only",
+    "n": 300,
+    "accuracy": 0.643,
+    "wilson95": [
+      0.588,
+      0.695
+    ],
+    "TP": 175,
+    "FP": 94,
+    "FN": 13,
+    "TN": 18,
+    "precision_answer": 0.651,
+    "recall_answerable": 0.931,
+    "false_positive_rate_noinfo": 0.839,
+    "over_refusal_rate": 0.069,
+    "citation_verbatim": "269/269",
+    "top_doc_is_gold_evidence_rate": 0.327,
+    "baseline_always_answer_accuracy": 0.627
+  },
+  "ablation_bm25_only": {
+    "split": "dev_bm25_only",
+    "n": 300,
+    "accuracy": 0.64,
+    "wilson95": [
+      0.584,
+      0.692
+    ],
+    "TP": 125,
+    "FP": 45,
+    "FN": 63,
+    "TN": 67,
+    "precision_answer": 0.735,
+    "recall_answerable": 0.665,
+    "false_positive_rate_noinfo": 0.402,
+    "over_refusal_rate": 0.335,
+    "citation_verbatim": "170/170",
+    "top_doc_is_gold_evidence_rate": 0.418,
+    "baseline_always_answer_accuracy": 0.627
+  },
+  "disclosure": "dev 在 v1/v2 已看过，非全新留出；test 无标签未评；阈值与模型只用 train 拟合",
+  "runtime_sec": 2
+}

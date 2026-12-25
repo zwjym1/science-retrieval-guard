@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+# 真实数据与模型不进仓：SciFact CC BY-NC 不再分发，模型体积大，下载方式见 README
+data-real/
+models/
+# 内部评审材料不进仓
+packet-anon*.txt
+gemini-review*.txt
+gemini_review.py
+# 特征缓存可由 rag_v8.py 重新生成
+rag-v8-features.json

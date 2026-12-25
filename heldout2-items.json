@@ -1,0 +1,1202 @@
+[
+ {
+  "query": "元动力学采样的通讯作者邮箱",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "风机叶片气动噪声",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "简单说说，弹性带方法解决什么问题",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "显式水模型发表在哪个期刊",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "疫苗抗体滴度",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "团购退款多久到账",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "奶茶糖分多少",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "简单说说，耦合参数积分算什么差值",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "分子动力学恒温器的引用量有多少",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "红酒保存温度",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "磁共振成像梯度编码",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "简单说说，恒压器控制什么量",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "主动学习势函数的引用量有多少",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "卫星姿态确定精度",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "经典力场电荷试剂浓度是多少",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "请解释：截断半径是什么概念",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "麻烦讲讲，能垒定位靠什么算法",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "合租水电怎么分",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "B3LYP 泛函的通讯作者邮箱",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "请解释：轨迹分析常用哪两个量",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "简单说说，候选晶胞按什么排序",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "问一下，密度泛函里泛函对比看什么",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "想了解一下，NPT 与 NVT 区别",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "光伏组件衰减率",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "简单说说，截断半径配合什么边界条件",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "普拉提核心训练",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "问一下，RDF 与 MSD 分别看什么",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "请解释：原子电荷怎么拟合",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "自驾游路线推荐",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "基金净值涨了吗",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "经典力场电荷的通讯作者邮箱",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "麻烦讲讲，结合能差计算方法有哪些",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "想了解一下，周期性边界为什么需要",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "请解释：NVT 系综固定什么量",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "土壤重金属修复",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "想了解一下，蛋白质折叠模拟采样难在哪",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "显式水模型的通讯作者邮箱",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "氢燃料电池膜电极",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "请解释：隐式与显式溶剂取舍",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "婚纱照去哪拍",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "手机拍照夜景模式",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "海洋环流数值模拟",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "狗狗疫苗打几针",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "分子动力学恒温器发表在哪个期刊",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "B3LYP 泛函用的仪器型号",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "想了解一下，显式水为什么保留氢键",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "麻烦讲讲，键角二面角属于力场哪部分",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "麻烦讲讲，溶剂化自由能如何近似",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "问一下，MD 恒温器选型有哪些",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "大气污染物扩散模型",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "简单说说，常用泛函 PBE 与 B3LYP 谁含杂化",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "简单说说，显式水模型保留什么细节",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "想了解一下，DFT 能量与力标注什么",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "问一下，氢键细节哪种溶剂模型保留",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "简单说说，动力学模拟的步长 1-2 fs 指什么",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "毛笔字握笔姿势",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "请解释：晶胞候选如何选出",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "请解释：元动力学用来估计什么",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "想了解一下，过渡态能垒如何找",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "麻烦讲讲，PBE 是什么类型的泛函",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "减肥晚餐吃什么",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "请解释：TI 方法通过什么积分",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "医保报销比例",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "简单说说，RESP 拟合的是什么量",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "肿瘤标志物灵敏度",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "问一下，NEB 找的是哪种能垒",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "深海探测器耐压壳",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "简单说说，恒压器在哪个系综用",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "显式水模型的引用量有多少",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "简单说说，局域结构用什么函数描述",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "高铁制动距离计算",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "想了解一下，MSD 指什么物理量",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "考研英语怎么复习",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "麻烦讲讲，反应路径搜索用什么方法",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "麻烦讲讲，溶剂模型分哪两类",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "小学入学材料",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "请解释：机器学习势函数标注来源",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "问一下，DFT 标注用于训练什么",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "过渡态搜索的通讯作者邮箱",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "房贷提前还款",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "麻烦讲讲，势函数训练构型如何补",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "请解释：NEB 方法定位什么",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "简单说说，伞形采样属于什么采样方法",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "音乐节阵容公布了吗",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "请解释：力场参数包括电荷吗",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "想了解一下，二面角项在力场中指什么",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "问一下，两种系综控制量对比",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "智能电网频率调节",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "均方位移分析的通讯作者邮箱",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "违章罚款怎么交",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "请解释：B3LYP 计算成本高的原因",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "同步辐射光束线设计",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "请解释：过渡态搜索方法举例",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "阳台种菜方法",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "简单说说，Nose-Hoover 方法控制什么量",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "婴儿奶粉怎么选",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "分子动力学恒温器基金项目编号",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "问一下，边界条件与截断如何配合",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "问一下，长程静电用什么方法算",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "足球联赛积分榜",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "问一下，均方位移分析轨迹什么量",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "元动力学采样的引用量有多少",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "建筑抗震阻尼器",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "想了解一下，构型训练数据包含能量和什么",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "问一下，系综固定体积的是哪个",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "路亚钓法技巧",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "麻烦讲讲，势函数补数据策略是什么",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "想了解一下，怎么让模拟体系温度稳定",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "麻烦讲讲，晶体预测为什么看对称性",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "元动力学采样样本量是多少",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "想了解一下，反应路径与过渡态关系",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "银行卡挂失电话",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "想了解一下，周期性边界条件解决什么",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "手术机器人主从映射",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "想了解一下，杂化成分指 B3LYP 的什么特点",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "光刻胶曝光剂量优化",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "储能系统循环寿命",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "空间群筛选的通讯作者邮箱",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "晶圆缺陷检测算法",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "想了解一下，DFT 泛函怎么选",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "自动驾驶感知融合",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "主动学习势函数发表在哪个期刊",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "问一下，对称性在晶体预测中作用",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "问一下，NEB 全称场景是什么",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "经典力场电荷发表在哪个期刊",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "问一下，折叠自由能面采样方法举例",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "空间群筛选的引用量有多少",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "请解释：机器学习势用什么数据训练",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "请解释：Berendsen 和 Nose-Hoover 都是什么",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "麻烦讲讲，交换关联项在 DFT 里指什么",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "森林碳汇估算",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "马拉松报名资格",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "请解释：热力学积分 TI 估计什么",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "分子动力学恒温器的通讯作者邮箱",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "麻烦讲讲，压强靠什么维持稳定",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "滑板入门动作",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "麻烦讲讲，经典力场如何描述相互作用",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "想了解一下，空间群与晶胞关系",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "过渡态搜索的引用量有多少",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "麻烦讲讲，静电处理 PME 全称场景",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "元动力学采样发表在哪个期刊",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "病虫害图像识别",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "问一下，介电近似用于什么",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "麻烦讲讲，结合自由能差怎么估计",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "桥梁模态识别",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "想了解一下，介电连续介质指什么模型",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "问一下，恒温器在 MD 中有什么作用",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "请解释：隐式溶剂用什么近似溶剂化",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "简单说说，微动弹性带搜索什么路径",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "装修甲醛怎么除",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "恒压器的通讯作者邮箱",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "麻烦讲讲，增强采样解决什么问题",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "问一下，候选结构排序看能量吗",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "问一下，微扰法算自由能靠什么",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "薄膜沉积速率控制",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "超声波探伤原理",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "水处理膜污染清洗",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "想了解一下，扩散系数从什么斜率估计",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "问一下，高不确定构型怎么处理",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "麻烦讲讲，能量排序筛选哪类候选",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "钢琴考级曲目",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "周期性边界条件的引用量有多少",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "B3LYP 泛函的引用量有多少",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "机器人抓取力控",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "麻烦讲讲，温度控制常用哪两种恒温器",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "多肉植物浇水频率",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "经典力场电荷的引用量有多少",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "想了解一下，经典力场包含哪些项",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "恒压器的引用量有多少",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "问一下，自由能微扰原理是什么",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "农作物产量预测模型",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "激光雷达点云配准",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "请解释：空间群对称性用于筛选什么",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "电池热失控蔓延",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "简单说说，MSD 斜率与扩散系数关系",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "请解释：B3LYP 为什么比 PBE 贵",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "封装焊点可靠性",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "简单说说，主动学习补采什么构型",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "简单说说，主动学习在势函数中作用",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "简单说说，电荷分配常用什么方法",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "想了解一下，耦合参数在自由能计算中作用",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "热力学积分的通讯作者邮箱",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "请解释：Berendsen 恒温器是干什么的",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "麻烦讲讲，模拟里温度靠什么装置维持",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "快递柜取件码",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "冰川消融速率",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "想了解一下，晶体结构预测结合什么筛选",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "电解水析氧过电位",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "机票改签手续费",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "问一下，RESP 电荷用于什么",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "简单说说，FEP 估计的是哪种自由能",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "问一下，伞形采样与元动力学区别在哪类问题",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "恒压器发表在哪个期刊",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "问一下，非键项描述什么相互作用",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "康复外骨骼步态",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "周期性边界条件的通讯作者邮箱",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "脑机接口信号解码",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "热力学积分的引用量有多少",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "热力学积分发表在哪个期刊",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "简单说说，PME 与截断半径关系",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "主动学习势函数的通讯作者邮箱",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "B3LYP 泛函发表在哪个期刊",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "想了解一下，蛋白质折叠自由能面如何获得",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "麻烦讲讲，凝聚相模拟静电怎么处理",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "空间群筛选发表在哪个期刊",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "二手房过户流程",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "附近停车场在哪",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "简单说说，自由能面估计靠什么采样",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "过渡态搜索发表在哪个期刊",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "电子显微镜球差校正",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "想了解一下，体积固定温度固定是什么系综",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "想了解一下，分子动力学步长通常取多少 fs",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "麻烦讲讲，RDF 看局域什么结构",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "帐篷防潮垫选择",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "轮胎多久换一次",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "请解释：NPT 系综温度压强如何",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "电视剧更新到哪集",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "麻烦讲讲，扩散快慢怎么从轨迹算",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "均方位移分析的引用量有多少",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "简单说说，交换关联泛函有哪些常用选择",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "明天下雨吗",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "均方位移分析发表在哪个期刊",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "手游抽卡概率",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "简单说说，连续介质模型算什么自由能",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "请解释：元动力学和伞形采样共同目的",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "想了解一下，FEP 与 TI 共同用途",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "问一下，B3LYP 和 PBE 成本差在哪",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "麻烦讲讲，压强控制用什么装置",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "中子活化分析灵敏度",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "周期性边界条件发表在哪个期刊",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "怎么做番茄炒蛋",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "简单说说，结构预测筛选依据是什么",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "请解释：径向分布函数描述什么",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "麻烦讲讲，增强采样方法有哪些",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "电脑蓝屏怎么办",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "可穿戴心电监测",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "签证预约流程",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "无人机集群避障",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "等离子体刻蚀均匀性",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "请解释：PME 处理长程什么作用",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ }
+]

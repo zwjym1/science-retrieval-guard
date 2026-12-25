@@ -1,0 +1,34 @@
+{
+  "dataset": {
+    "n": 100,
+    "note": "v4压力测试:未见侧面60+新近域40;合成集仅验方法"
+  },
+  "full": {
+    "n": 100,
+    "accuracy": 1.0,
+    "accuracy_wilson95": [
+      0.963,
+      1.0
+    ],
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 100,
+    "precision_answered": 0.0,
+    "recall_answerable": 0.0,
+    "fp_rate_on_negatives": 0.0,
+    "citation_verified": "0/0",
+    "by_kind": {
+      "adversarial": {
+        "n": 60,
+        "correct": 60,
+        "acc": 1.0
+      },
+      "near_unanswerable": {
+        "n": 40,
+        "correct": 40,
+        "acc": 1.0
+      }
+    }
+  }
+}

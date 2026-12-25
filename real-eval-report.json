@@ -1,0 +1,51 @@
+{
+  "dataset": "SciFact Wadden et al. EMNLP2020 CC BY-NC 2.0",
+  "corpus_docs": 5183,
+  "source_url": "https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz",
+  "tarball_sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+  "annotation": "expert labels from dataset creators, independent of author; evidence empty=NoInfo",
+  "train": {
+    "split": "claims_train_calibration",
+    "n": 809,
+    "threshold_frozen_from_train": 1.0164,
+    "train_calibration_F0.5": 0.784,
+    "accuracy": 0.731,
+    "wilson95": [
+      0.699,
+      0.76
+    ],
+    "TP": 396,
+    "FP": 109,
+    "FN": 109,
+    "TN": 195,
+    "precision_answer": 0.784,
+    "recall_answerable": 0.784,
+    "false_positive_rate_noinfo": 0.359,
+    "over_refusal_rate": 0.216,
+    "citation_verbatim": "505/505",
+    "top_doc_is_gold_evidence_rate": 0.64,
+    "baseline_always_answer_accuracy": 0.624
+  },
+  "dev_heldout": {
+    "split": "claims_dev_heldout",
+    "n": 300,
+    "threshold_frozen_from_train": 1.0164,
+    "train_calibration_F0.5": 0.784,
+    "accuracy": 0.7,
+    "wilson95": [
+      0.646,
+      0.749
+    ],
+    "TP": 138,
+    "FP": 40,
+    "FN": 50,
+    "TN": 72,
+    "precision_answer": 0.775,
+    "recall_answerable": 0.734,
+    "false_positive_rate_noinfo": 0.357,
+    "over_refusal_rate": 0.266,
+    "citation_verbatim": "178/178",
+    "top_doc_is_gold_evidence_rate": 0.618,
+    "baseline_always_answer_accuracy": 0.627
+  }
+}

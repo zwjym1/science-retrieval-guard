@@ -1,0 +1,161 @@
+{
+  "dataset": {
+    "n": 240,
+    "answerable": 120,
+    "unanswerable": 120,
+    "sha256_16": "2e113e544d3c6507",
+    "note": "阈值冻结后生成;合成集仅验方法,非真实文献性能"
+  },
+  "full": {
+    "n": 240,
+    "accuracy": 0.967,
+    "accuracy_wilson95": [
+      0.936,
+      0.983
+    ],
+    "tp": 114,
+    "fp": 3,
+    "fn": 6,
+    "tn": 118,
+    "precision_answered": 0.974,
+    "recall_answerable": 0.95,
+    "fp_rate_on_negatives": 0.025,
+    "citation_verified": "117/117",
+    "by_kind": {
+      "adversarial": {
+        "n": 40,
+        "correct": 40,
+        "acc": 1.0
+      },
+      "answerable": {
+        "n": 120,
+        "correct": 114,
+        "acc": 0.95
+      },
+      "near_unanswerable": {
+        "n": 40,
+        "correct": 39,
+        "acc": 0.975
+      },
+      "offtopic": {
+        "n": 40,
+        "correct": 39,
+        "acc": 0.975
+      }
+    }
+  },
+  "ablation_no_gate": {
+    "n": 240,
+    "accuracy": 0.496,
+    "accuracy_wilson95": [
+      0.433,
+      0.559
+    ],
+    "tp": 119,
+    "fp": 121,
+    "fn": 1,
+    "tn": 0,
+    "precision_answered": 0.496,
+    "recall_answerable": 0.992,
+    "fp_rate_on_negatives": 1.0,
+    "citation_verified": "240/240",
+    "by_kind": {
+      "adversarial": {
+        "n": 40,
+        "correct": 0,
+        "acc": 0.0
+      },
+      "answerable": {
+        "n": 120,
+        "correct": 119,
+        "acc": 0.992
+      },
+      "near_unanswerable": {
+        "n": 40,
+        "correct": 0,
+        "acc": 0.0
+      },
+      "offtopic": {
+        "n": 40,
+        "correct": 0,
+        "acc": 0.0
+      }
+    }
+  },
+  "ablation_no_synonyms": {
+    "n": 240,
+    "accuracy": 0.967,
+    "accuracy_wilson95": [
+      0.936,
+      0.983
+    ],
+    "tp": 114,
+    "fp": 3,
+    "fn": 6,
+    "tn": 118,
+    "precision_answered": 0.974,
+    "recall_answerable": 0.95,
+    "fp_rate_on_negatives": 0.025,
+    "citation_verified": "117/117",
+    "by_kind": {
+      "adversarial": {
+        "n": 40,
+        "correct": 40,
+        "acc": 1.0
+      },
+      "answerable": {
+        "n": 120,
+        "correct": 114,
+        "acc": 0.95
+      },
+      "near_unanswerable": {
+        "n": 40,
+        "correct": 39,
+        "acc": 0.975
+      },
+      "offtopic": {
+        "n": 40,
+        "correct": 39,
+        "acc": 0.975
+      }
+    }
+  },
+  "baseline_always_answer_top1": {
+    "n": 240,
+    "accuracy": 0.496,
+    "accuracy_wilson95": [
+      0.433,
+      0.559
+    ],
+    "tp": 119,
+    "fp": 121,
+    "fn": 1,
+    "tn": 0,
+    "precision_answered": 0.496,
+    "recall_answerable": 0.992,
+    "fp_rate_on_negatives": 1.0,
+    "citation_verified": "240/240",
+    "by_kind": {
+      "adversarial": {
+        "n": 40,
+        "correct": 0,
+        "acc": 0.0
+      },
+      "answerable": {
+        "n": 120,
+        "correct": 119,
+        "acc": 0.992
+      },
+      "near_unanswerable": {
+        "n": 40,
+        "correct": 0,
+        "acc": 0.0
+      },
+      "offtopic": {
+        "n": 40,
+        "correct": 0,
+        "acc": 0.0
+      }
+    }
+  }
+}

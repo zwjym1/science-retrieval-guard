@@ -1,0 +1,123 @@
+{
+  "dataset": {
+    "n": 240,
+    "answerable": 120,
+    "unanswerable": 120,
+    "sha256_16": "502f48bca9b24d43",
+    "note": "v3全新留出集;向量蕴含门冻结后生成;合成集仅验方法"
+  },
+  "full": {
+    "n": 240,
+    "accuracy": 0.883,
+    "accuracy_wilson95": [
+      0.837,
+      0.918
+    ],
+    "tp": 119,
+    "fp": 28,
+    "fn": 1,
+    "tn": 93,
+    "precision_answered": 0.81,
+    "recall_answerable": 0.992,
+    "fp_rate_on_negatives": 0.231,
+    "citation_verified": "147/147",
+    "by_kind": {
+      "adversarial": {
+        "n": 40,
+        "correct": 13,
+        "acc": 0.325
+      },
+      "answerable": {
+        "n": 120,
+        "correct": 119,
+        "acc": 0.992
+      },
+      "near_unanswerable": {
+        "n": 40,
+        "correct": 40,
+        "acc": 1.0
+      },
+      "offtopic": {
+        "n": 40,
+        "correct": 40,
+        "acc": 1.0
+      }
+    }
+  },
+  "ablation_legacy_gate": {
+    "n": 240,
+    "accuracy": 0.9,
+    "accuracy_wilson95": [
+      0.856,
+      0.932
+    ],
+    "tp": 118,
+    "fp": 23,
+    "fn": 2,
+    "tn": 98,
+    "precision_answered": 0.837,
+    "recall_answerable": 0.983,
+    "fp_rate_on_negatives": 0.19,
+    "citation_verified": "141/141",
+    "by_kind": {
+      "adversarial": {
+        "n": 40,
+        "correct": 20,
+        "acc": 0.5
+      },
+      "answerable": {
+        "n": 120,
+        "correct": 118,
+        "acc": 0.983
+      },
+      "near_unanswerable": {
+        "n": 40,
+        "correct": 38,
+        "acc": 0.95
+      },
+      "offtopic": {
+        "n": 40,
+        "correct": 40,
+        "acc": 1.0
+      }
+    }
+  },
+  "ablation_no_gate": {
+    "n": 240,
+    "accuracy": 0.496,
+    "accuracy_wilson95": [
+      0.433,
+      0.559
+    ],
+    "tp": 119,
+    "fp": 121,
+    "fn": 1,
+    "tn": 0,
+    "precision_answered": 0.496,
+    "recall_answerable": 0.992,
+    "fp_rate_on_negatives": 1.0,
+    "citation_verified": "240/240",
+    "by_kind": {
+      "adversarial": {
+        "n": 40,
+        "correct": 0,
+        "acc": 0.0
+      },
+      "answerable": {
+        "n": 120,
+        "correct": 119,
+        "acc": 0.992
+      },
+      "near_unanswerable": {
+        "n": 40,
+        "correct": 0,
+        "acc": 0.0
+      },
+      "offtopic": {
+        "n": 40,
+        "correct": 0,
+        "acc": 0.0
+      }
+    }
+  }
+}

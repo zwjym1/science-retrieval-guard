@@ -1,0 +1,3002 @@
+[
+ {
+  "id": 1,
+  "claim": "0-dimensional biomaterials show inductive properties.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.5481,
+  "bm25": 9.31,
+  "wcov": 0.362,
+  "top_doc": 10931595
+ },
+ {
+  "id": 3,
+  "claim": "1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9656,
+  "bm25": 33.93,
+  "wcov": 0.287,
+  "top_doc": 14717500
+ },
+ {
+  "id": 5,
+  "claim": "1/2000 in UK have abnormal PrP positivity.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.0187,
+  "bm25": 21.23,
+  "wcov": 0.594,
+  "top_doc": 13734012
+ },
+ {
+  "id": 13,
+  "claim": "5% of perinatal mortality is due to low birth weight.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.303,
+  "bm25": 21.81,
+  "wcov": 0.867,
+  "top_doc": 1263446
+ },
+ {
+  "id": 36,
+  "claim": "A deficiency of vitamin B12 increases blood levels of homocysteine.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.3066,
+  "bm25": 31.97,
+  "wcov": 0.667,
+  "top_doc": 42441846
+ },
+ {
+  "id": 42,
+  "claim": "A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2185,
+  "bm25": 39.29,
+  "wcov": 0.433,
+  "top_doc": 18174210
+ },
+ {
+  "id": 48,
+  "claim": "A total of 1,000 people in the UK are asymptomatic carriers of vCJD infection.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9114,
+  "bm25": 24.5,
+  "wcov": 0.421,
+  "top_doc": 18617259
+ },
+ {
+  "id": 49,
+  "claim": "ADAR1 binds to Dicer to cleave pre-miRNA.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 1.0028,
+  "bm25": 28.67,
+  "wcov": 0.429,
+  "top_doc": 5953485
+ },
+ {
+  "id": 50,
+  "claim": "AIRE is expressed in some skin tumors.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3803,
+  "bm25": 25.82,
+  "wcov": 0.864,
+  "top_doc": 12580014
+ },
+ {
+  "id": 51,
+  "claim": "ALDH1 expression is associated with better breast cancer outcomes.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1351,
+  "bm25": 24.01,
+  "wcov": 0.655,
+  "top_doc": 45638119
+ },
+ {
+  "id": 53,
+  "claim": "ALDH1 expression is associated with poorer prognosis in breast cancer.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2977,
+  "bm25": 28.55,
+  "wcov": 0.727,
+  "top_doc": 45638119
+ },
+ {
+  "id": 54,
+  "claim": "AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.142,
+  "bm25": 29.97,
+  "wcov": 0.543,
+  "top_doc": 32408470
+ },
+ {
+  "id": 56,
+  "claim": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.7772,
+  "bm25": 55.81,
+  "wcov": 0.661,
+  "top_doc": 4709641
+ },
+ {
+  "id": 57,
+  "claim": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.7557,
+  "bm25": 55.81,
+  "wcov": 0.64,
+  "top_doc": 4709641
+ },
+ {
+  "id": 70,
+  "claim": "Activation of PPM1D suppresses p53 function.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1686,
+  "bm25": 23.76,
+  "wcov": 0.693,
+  "top_doc": 5956380
+ },
+ {
+  "id": 72,
+  "claim": "Activator-inhibitor pairs are provided dorsally by Admpchordin.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.524,
+  "bm25": 10.2,
+  "wcov": 0.32,
+  "top_doc": 16705338
+ },
+ {
+  "id": 75,
+  "claim": "Active H. pylori urease has a polymeric structure that compromises two subunits, UreA and UreB.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.1359,
+  "bm25": 34.87,
+  "wcov": 0.438,
+  "top_doc": 4387784
+ },
+ {
+  "id": 94,
+  "claim": "Albendazole is used to treat lymphatic filariasis.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.8644,
+  "bm25": 14.96,
+  "wcov": 0.565,
+  "top_doc": 1215116
+ },
+ {
+  "id": 99,
+  "claim": "Alizarin forms hydrogen bonds with residues involved in PGAM1 substrate binding.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.8733,
+  "bm25": 27.11,
+  "wcov": 0.331,
+  "top_doc": 18810195
+ },
+ {
+  "id": 100,
+  "claim": "All hematopoietic stem cells segregate their chromosomes randomly.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.5161,
+  "bm25": 33.87,
+  "wcov": 0.839,
+  "top_doc": 4381486
+ },
+ {
+  "id": 113,
+  "claim": "Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.7968,
+  "bm25": 42.16,
+  "wcov": 0.954,
+  "top_doc": 6157837
+ },
+ {
+  "id": 115,
+  "claim": "Anthrax spores can be disposed of easily after they are dispersed.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.8762,
+  "bm25": 22.81,
+  "wcov": 0.42,
+  "top_doc": 33872649
+ },
+ {
+  "id": 118,
+  "claim": "Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.9845,
+  "bm25": 59.27,
+  "wcov": 0.799,
+  "top_doc": 6372244
+ },
+ {
+  "id": 124,
+  "claim": "Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.4394,
+  "bm25": 39.24,
+  "wcov": 0.655,
+  "top_doc": 4883040
+ },
+ {
+  "id": 127,
+  "claim": "Arginine 90 in p150n is important for interaction with EB1.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.7582,
+  "bm25": 19.28,
+  "wcov": 0.373,
+  "top_doc": 35231675
+ },
+ {
+  "id": 128,
+  "claim": "Arterioles have a larger lumen diameter than venules.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.782,
+  "bm25": 19.62,
+  "wcov": 0.39,
+  "top_doc": 23513718
+ },
+ {
+  "id": 129,
+  "claim": "Articles published in open access format are less likely to be cited than traditional journals.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.6054,
+  "bm25": 41.56,
+  "wcov": 0.774,
+  "top_doc": 27768226
+ },
+ {
+  "id": 130,
+  "claim": "Articles published in open access format are more likely to be cited than traditional journals.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.6016,
+  "bm25": 41.63,
+  "wcov": 0.769,
+  "top_doc": 27768226
+ },
+ {
+  "id": 132,
+  "claim": "Aspirin inhibits the production of PGE2.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.804,
+  "bm25": 15.36,
+  "wcov": 0.497,
+  "top_doc": 21181273
+ },
+ {
+  "id": 133,
+  "claim": "Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9363,
+  "bm25": 27.61,
+  "wcov": 0.384,
+  "top_doc": 5270265
+ },
+ {
+  "id": 137,
+  "claim": "Asymptomatic visual impairment screening in elderly populations does not lead to improved vision.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.4616,
+  "bm25": 43.89,
+  "wcov": 0.584,
+  "top_doc": 26016929
+ },
+ {
+  "id": 141,
+  "claim": "Auditory entrainment is strengthened when people see congruent visual and auditory information.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.8127,
+  "bm25": 57.47,
+  "wcov": 0.663,
+  "top_doc": 14437255
+ },
+ {
+  "id": 142,
+  "claim": "Autologous transplantation of mesenchymal stem cells causes a higher rate of opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.4806,
+  "bm25": 41.71,
+  "wcov": 0.646,
+  "top_doc": 10582939
+ },
+ {
+  "id": 143,
+  "claim": "Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3992,
+  "bm25": 39.86,
+  "wcov": 0.602,
+  "top_doc": 10582939
+ },
+ {
+  "id": 146,
+  "claim": "Autologous transplantation of mesenchymal stem cells has lower rates of rejection than induction therapy with anti-interleukin-2 receptor antibodies.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.5058,
+  "bm25": 40.6,
+  "wcov": 0.694,
+  "top_doc": 10582939
+ },
+ {
+  "id": 148,
+  "claim": "Autophagy declines in aged organisms.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.4826,
+  "bm25": 24.13,
+  "wcov": 1.0,
+  "top_doc": 1084345
+ },
+ {
+  "id": 163,
+  "claim": "Bariatric surgery has a positive impact on mental health.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.402,
+  "bm25": 35.37,
+  "wcov": 0.695,
+  "top_doc": 18872233
+ },
+ {
+  "id": 171,
+  "claim": "Basophils counteract disease development in patients with systemic lupus erythematosus (SLE).",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.9197,
+  "bm25": 55.26,
+  "wcov": 0.814,
+  "top_doc": 12670680
+ },
+ {
+  "id": 179,
+  "claim": "Birth-weight is positively associated with breast cancer.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.0561,
+  "bm25": 18.19,
+  "wcov": 0.692,
+  "top_doc": 2140497
+ },
+ {
+  "id": 180,
+  "claim": "Blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6 leads to increased TDP-43-induced neuronal loss.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.9234,
+  "bm25": 58.52,
+  "wcov": 0.753,
+  "top_doc": 16966326
+ },
+ {
+  "id": 183,
+  "claim": "Bone marrow cells contribute to adult macrophage compartments.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.0329,
+  "bm25": 23.44,
+  "wcov": 0.564,
+  "top_doc": 8137081
+ },
+ {
+  "id": 185,
+  "claim": "Breast cancer development is determined exclusively by genetic factors.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.871,
+  "bm25": 17.24,
+  "wcov": 0.526,
+  "top_doc": 21874312
+ },
+ {
+  "id": 198,
+  "claim": "CCL19 is absent within dLNs.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.6762,
+  "bm25": 9.81,
+  "wcov": 0.48,
+  "top_doc": 40590358
+ },
+ {
+  "id": 208,
+  "claim": "CHEK2 is not associated with breast cancer.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3751,
+  "bm25": 26.81,
+  "wcov": 0.839,
+  "top_doc": 13519661
+ },
+ {
+  "id": 212,
+  "claim": "CR is associated with higher methylation age.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.8971,
+  "bm25": 14.68,
+  "wcov": 0.603,
+  "top_doc": 6042706
+ },
+ {
+  "id": 213,
+  "claim": "CRP is not predictive of postoperative mortality following Coronary Artery Bypass Graft (CABG) surgery.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.4542,
+  "bm25": 47.81,
+  "wcov": 0.498,
+  "top_doc": 27054878
+ },
+ {
+  "id": 216,
+  "claim": "CX3CR1 on the Th2 cells impairs T cell survival",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 1.0113,
+  "bm25": 22.61,
+  "wcov": 0.559,
+  "top_doc": 21366394
+ },
+ {
+  "id": 217,
+  "claim": "CX3CR1 on the Th2 cells promotes T cell survival",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.0485,
+  "bm25": 22.61,
+  "wcov": 0.596,
+  "top_doc": 21366394
+ },
+ {
+  "id": 218,
+  "claim": "CX3CR1 on the Th2 cells promotes airway inflammation.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3161,
+  "bm25": 32.26,
+  "wcov": 0.671,
+  "top_doc": 21366394
+ },
+ {
+  "id": 219,
+  "claim": "CX3CR1 on the Th2 cells suppresses airway inflammation.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2887,
+  "bm25": 32.26,
+  "wcov": 0.644,
+  "top_doc": 21366394
+ },
+ {
+  "id": 230,
+  "claim": "Carriers of the alcohol aldehyde dehydrogenase deficiency mutation drink less that non-carries.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1874,
+  "bm25": 29.0,
+  "wcov": 0.607,
+  "top_doc": 3067015
+ },
+ {
+  "id": 232,
+  "claim": "Cataract and trachoma are the primary cause of blindness in Southern Sudan.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.6161,
+  "bm25": 44.24,
+  "wcov": 0.731,
+  "top_doc": 7655029
+ },
+ {
+  "id": 233,
+  "claim": "Cell autonomous sex determination in somatic cells does not occur in Galliformes.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1518,
+  "bm25": 27.01,
+  "wcov": 0.611,
+  "top_doc": 4388470
+ },
+ {
+  "id": 236,
+  "claim": "Cell autonomous sex determination in somatic cells occurs in Passeriformes.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2479,
+  "bm25": 27.01,
+  "wcov": 0.708,
+  "top_doc": 4388470
+ },
+ {
+  "id": 237,
+  "claim": "Cells lacking clpC have a defect in sporulation efficiency in Bacillus subtilis.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.0986,
+  "bm25": 30.91,
+  "wcov": 0.48,
+  "top_doc": 34386619
+ },
+ {
+  "id": 238,
+  "claim": "Cells undergoing methionine restriction may activate miRNAs.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.7828,
+  "bm25": 18.6,
+  "wcov": 0.411,
+  "top_doc": 4463811
+ },
+ {
+  "id": 239,
+  "claim": "Cellular aging closely links to an older appearance.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.8513,
+  "bm25": 19.26,
+  "wcov": 0.466,
+  "top_doc": 7042304
+ },
+ {
+  "id": 248,
+  "claim": "Chenodeosycholic acid treatment increases whole-body energy expenditure.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.4773,
+  "bm25": 32.86,
+  "wcov": 0.82,
+  "top_doc": 1568684
+ },
+ {
+  "id": 249,
+  "claim": "Chenodeosycholic acid treatment reduces whole-body energy expenditure.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2545,
+  "bm25": 29.72,
+  "wcov": 0.66,
+  "top_doc": 25050364
+ },
+ {
+  "id": 261,
+  "claim": "Chronic aerobic exercise alters endothelial function, improving vasodilating mechanisms mediated by NO.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.0807,
+  "bm25": 25.31,
+  "wcov": 0.575,
+  "top_doc": 35271381
+ },
+ {
+  "id": 268,
+  "claim": "Cold exposure increases BAT recruitment.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.1239,
+  "bm25": 21.52,
+  "wcov": 0.694,
+  "top_doc": 970012
+ },
+ {
+  "id": 269,
+  "claim": "Cold exposure reduces BAT recruitment.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.307,
+  "bm25": 23.43,
+  "wcov": 0.838,
+  "top_doc": 36838958
+ },
+ {
+  "id": 274,
+  "claim": "Combination nicotine replacement therapies with varenicline or bupropion lead to significantly higher long-term abstinence rates at 52 weeks than varenicline monotherapy.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.3826,
+  "bm25": 86.96,
+  "wcov": 0.643,
+  "top_doc": 11614737
+ },
+ {
+  "id": 275,
+  "claim": "Combining phosphatidylinositide 3-kinase and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.4141,
+  "bm25": 38.96,
+  "wcov": 0.635,
+  "top_doc": 4961038
+ },
+ {
+  "id": 279,
+  "claim": "Commelina yellow mottle virus' (ComYMV) genome consists of 7489 baise pairs.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.6099,
+  "bm25": 48.26,
+  "wcov": 0.645,
+  "top_doc": 14376683
+ },
+ {
+  "id": 294,
+  "claim": "Crossover hot spots are not found within gene promoters in Saccharomyces cerevisiae.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.0368,
+  "bm25": 22.43,
+  "wcov": 0.588,
+  "top_doc": 10874408
+ },
+ {
+  "id": 295,
+  "claim": "Crosstalk between dendritic cells (DCs) and innate lymphoid cells (ILCs) is important in the regulation of intestinal homeostasis.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.9048,
+  "bm25": 56.15,
+  "wcov": 0.782,
+  "top_doc": 20310709
+ },
+ {
+  "id": 298,
+  "claim": "Cytochrome c is released from the mitochondrial intermembrane space to cytosol during apoptosis.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3672,
+  "bm25": 34.53,
+  "wcov": 0.677,
+  "top_doc": 39381118
+ },
+ {
+  "id": 300,
+  "claim": "Cytosolic proteins bind to iron-responsive elements on mRNAs coding for DMT1. Cytosolic proteins bind to iron-responsive elements on mRNAs coding for proteins involved in iron uptake.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.2525,
+  "bm25": 46.15,
+  "wcov": 0.329,
+  "top_doc": 16120395
+ },
+ {
+  "id": 303,
+  "claim": "DMRT1 is a sex-determining gene that is epigenetically regulated by the MHM region.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.2276,
+  "bm25": 36.28,
+  "wcov": 0.502,
+  "top_doc": 4085204
+ },
+ {
+  "id": 312,
+  "claim": "De novo assembly of sequence data has more specific contigs than unassembled sequence data.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 1.007,
+  "bm25": 29.85,
+  "wcov": 0.41,
+  "top_doc": 14464451
+ },
+ {
+  "id": 314,
+  "claim": "Deamination of cytidine to uridine on the minus strand of viral DNA results in catastrophic G-to-A mutations in the viral genome.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2639,
+  "bm25": 43.1,
+  "wcov": 0.402,
+  "top_doc": 544971
+ },
+ {
+  "id": 324,
+  "claim": "Deleting Raptor reduces G-CSF levels.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.7479,
+  "bm25": 14.05,
+  "wcov": 0.467,
+  "top_doc": 8724666
+ },
+ {
+  "id": 327,
+  "claim": "Deletion of αvβ8 does not result in a spontaneous inflammatory phenotype.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2684,
+  "bm25": 21.01,
+  "wcov": 0.848,
+  "top_doc": 17997584
+ },
+ {
+  "id": 338,
+  "claim": "Dexamethasone decreases risk of postoperative bleeding.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.5224,
+  "bm25": 35.36,
+  "wcov": 0.815,
+  "top_doc": 23349986
+ },
+ {
+  "id": 343,
+  "claim": "Diabetic patients with acute coronary syndrome experience increased short-term and long-term risk for bleeding events.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.6151,
+  "bm25": 42.27,
+  "wcov": 0.77,
+  "top_doc": 19308127
+ },
+ {
+  "id": 350,
+  "claim": "Discrimination between the initiator and elongation tRNAs depends on the translation initiation factor IF3.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.2657,
+  "bm25": 38.54,
+  "wcov": 0.495,
+  "top_doc": 16927286
+ },
+ {
+  "id": 354,
+  "claim": "Downregulation and mislocalization of Scribble prevents cell transformation and mammary tumorigenesis.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.7061,
+  "bm25": 46.83,
+  "wcov": 0.769,
+  "top_doc": 8774475
+ },
+ {
+  "id": 362,
+  "claim": "During the primary early antibody response activated B cells migrate toward the inner-and outer paracortical areas where oxysterol accumulation is generated by stromal cells.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.1018,
+  "bm25": 34.22,
+  "wcov": 0.417,
+  "top_doc": 38587347
+ },
+ {
+  "id": 380,
+  "claim": "Enhanced early production of inflammatory chemokines improves viral control in the lung.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3302,
+  "bm25": 29.17,
+  "wcov": 0.747,
+  "top_doc": 19005293
+ },
+ {
+  "id": 384,
+  "claim": "Epidemiological disease burden from noncommunicable diseases is more prevalent in low economic settings.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.1908,
+  "bm25": 32.73,
+  "wcov": 0.536,
+  "top_doc": 51972698
+ },
+ {
+  "id": 385,
+  "claim": "Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.0577,
+  "bm25": 27.32,
+  "wcov": 0.511,
+  "top_doc": 1032372
+ },
+ {
+  "id": 386,
+  "claim": "Errors in peripheral IV drug administration are most common during bolus administration and multiple-step medicine preparations.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1386,
+  "bm25": 35.65,
+  "wcov": 0.426,
+  "top_doc": 16495649
+ },
+ {
+  "id": 388,
+  "claim": "Ethanol stress decreases the expression of IBP in bacteria.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.8308,
+  "bm25": 18.48,
+  "wcov": 0.461,
+  "top_doc": 21602220
+ },
+ {
+  "id": 399,
+  "claim": "Exposure to fine particulate air pollution is relate to anxiety prevalence.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.9163,
+  "bm25": 52.79,
+  "wcov": 0.86,
+  "top_doc": 791050
+ },
+ {
+  "id": 410,
+  "claim": "Febrile seizures increase the threshold for development of epilepsy.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.6053,
+  "bm25": 38.9,
+  "wcov": 0.827,
+  "top_doc": 14924526
+ },
+ {
+  "id": 411,
+  "claim": "Febrile seizures reduce the threshold for development of epilepsy.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.4311,
+  "bm25": 35.91,
+  "wcov": 0.713,
+  "top_doc": 14924526
+ },
+ {
+  "id": 415,
+  "claim": "Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3452,
+  "bm25": 38.78,
+  "wcov": 0.57,
+  "top_doc": 4709641
+ },
+ {
+  "id": 421,
+  "claim": "Flexible molecules experience greater steric hindrance in the tumor microenviroment than rigid molecules.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.3448,
+  "bm25": 13.4,
+  "wcov": 0.077,
+  "top_doc": 4270992
+ },
+ {
+  "id": 431,
+  "claim": "FoxO3a activation in neuronal death is mediated by reactive oxygen species (ROS).",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1688,
+  "bm25": 31.27,
+  "wcov": 0.543,
+  "top_doc": 19922508
+ },
+ {
+  "id": 436,
+  "claim": "Free histones are degraded by a Rad53-dependent mechanism once DNA has been replicated.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.822,
+  "bm25": 20.66,
+  "wcov": 0.409,
+  "top_doc": 14637235
+ },
+ {
+  "id": 437,
+  "claim": "Functional consequences of genomic alterations due to Myelodysplastic syndrome (MDS) are poorly understood due to the lack of an animal model.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.9067,
+  "bm25": 26.26,
+  "wcov": 0.382,
+  "top_doc": 39851630
+ },
+ {
+  "id": 439,
+  "claim": "Fz/PCP-dependent Pk localizes to the anterior membrane of neuroectoderm cells during zebrafish neuralation",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.5309,
+  "bm25": 15.67,
+  "wcov": 0.218,
+  "top_doc": 5395426
+ },
+ {
+  "id": 440,
+  "claim": "Fz/PCP-dependent Pk localizes to the anterior membrane of notochord cells during zebrafish neuralation.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.5309,
+  "bm25": 15.67,
+  "wcov": 0.218,
+  "top_doc": 5395426
+ },
+ {
+  "id": 443,
+  "claim": "GATA-3 is important for hematopoietic stem cell (HSC) function.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.5642,
+  "bm25": 36.14,
+  "wcov": 0.841,
+  "top_doc": 10165258
+ },
+ {
+  "id": 452,
+  "claim": "Gene expression does not vary appreciably across genetically identical cells.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.7183,
+  "bm25": 14.47,
+  "wcov": 0.429,
+  "top_doc": 7042304
+ },
+ {
+  "id": 475,
+  "claim": "Glycolysis is one of the primary glycometabolic pathways in cells.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.6018,
+  "bm25": 12.59,
+  "wcov": 0.35,
+  "top_doc": 23576165
+ },
+ {
+  "id": 478,
+  "claim": "Golli-deficient T-cells prefer to differentiate into an anergic phenotype in the adaptive immune response when there are increased levels of Ca2+ in the cytosol.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.5534,
+  "bm25": 17.14,
+  "wcov": 0.211,
+  "top_doc": 11581157
+ },
+ {
+  "id": 491,
+  "claim": "HNF4A mutations can cause diabetes in mutant carriers by the age of 14 years",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.9086,
+  "bm25": 25.02,
+  "wcov": 0.408,
+  "top_doc": 56893404
+ },
+ {
+  "id": 501,
+  "claim": "Headaches are not correlated with cognitive impairment.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1108,
+  "bm25": 16.88,
+  "wcov": 0.773,
+  "top_doc": 17930286
+ },
+ {
+  "id": 502,
+  "claim": "Healthcare delivery efficiency in crowded delivery centers is impaired by improving structural, logistical, and interpersonal elements.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.6788,
+  "bm25": 22.21,
+  "wcov": 0.235,
+  "top_doc": 24318630
+ },
+ {
+  "id": 507,
+  "claim": "Helminths interfere with immune system control of macrophages activated by IL-4 favor Mycobacterium tuberculosis replication.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.2588,
+  "bm25": 39.82,
+  "wcov": 0.462,
+  "top_doc": 30774694
+ },
+ {
+  "id": 508,
+  "claim": "Hematopoietic Stem Cell purification reaches purity rate of up to 50%.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.9517,
+  "bm25": 25.5,
+  "wcov": 0.442,
+  "top_doc": 25516011
+ },
+ {
+  "id": 513,
+  "claim": "High cardiopulmonary fitness causes increased mortality rate.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9993,
+  "bm25": 19.73,
+  "wcov": 0.605,
+  "top_doc": 13230773
+ },
+ {
+  "id": 514,
+  "claim": "High dietary calcium intakes are unnecessary for prevention of secondary hyperparathyroidism in subjects with 25(OH)D levels above 75 nmol/liter.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.3047,
+  "bm25": 45.08,
+  "wcov": 0.403,
+  "top_doc": 4462079
+ },
+ {
+  "id": 516,
+  "claim": "High levels of CRP reduces the risk of exacerbations in chronic obstructive pulmonary disease (COPD).",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.029,
+  "bm25": 56.0,
+  "wcov": 0.909,
+  "top_doc": 29564505
+ },
+ {
+  "id": 517,
+  "claim": "High levels of copeptin decrease risk of diabetes.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.8503,
+  "bm25": 18.33,
+  "wcov": 0.484,
+  "top_doc": 19658917
+ },
+ {
+  "id": 521,
+  "claim": "High-sensitivity cardiac troponin T (HSCT-T) dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before acute myocardial injury (AMI).",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3068,
+  "bm25": 43.21,
+  "wcov": 0.443,
+  "top_doc": 34873974
+ },
+ {
+  "id": 525,
+  "claim": "Histone demethylase recruitment and a transient decrease in histone methylation is necessary for ligand-dependent induction of transcription by nuclear receptors.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3982,
+  "bm25": 42.47,
+  "wcov": 0.549,
+  "top_doc": 13639330
+ },
+ {
+  "id": 527,
+  "claim": "Homozygous deletion of murine Sbds gene from osterix-expressing mesenchymal stem and progenitor cells (MPCs) prevents oxidative stress.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.1982,
+  "bm25": 38.33,
+  "wcov": 0.432,
+  "top_doc": 1617327
+ },
+ {
+  "id": 528,
+  "claim": "Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.3254,
+  "bm25": 85.36,
+  "wcov": 0.618,
+  "top_doc": 5476778
+ },
+ {
+  "id": 532,
+  "claim": "Hyperfibrinogenemia decreases rates of femoropopliteal bypass thrombosis.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.8479,
+  "bm25": 20.78,
+  "wcov": 0.432,
+  "top_doc": 12991445
+ },
+ {
+  "id": 533,
+  "claim": "Hyperfibrinogenemia increases rates of femoropopliteal bypass thrombosis.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.8655,
+  "bm25": 20.78,
+  "wcov": 0.45,
+  "top_doc": 12991445
+ },
+ {
+  "id": 535,
+  "claim": "Hypertension is frequently observed in type 1 diabetes patients.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 1.0094,
+  "bm25": 17.75,
+  "wcov": 0.654,
+  "top_doc": 2138843
+ },
+ {
+  "id": 536,
+  "claim": "Hypocretin neurones induce panicprone state in rats.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.6623,
+  "bm25": 15.73,
+  "wcov": 0.348,
+  "top_doc": 24186125
+ },
+ {
+  "id": 539,
+  "claim": "Hypoglycemia increases the risk of dementia.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3257,
+  "bm25": 25.58,
+  "wcov": 0.814,
+  "top_doc": 13282296
+ },
+ {
+  "id": 540,
+  "claim": "Hypothalamic glutamate neurotransmission is crucial to energy balance.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2011,
+  "bm25": 27.38,
+  "wcov": 0.654,
+  "top_doc": 17150648
+ },
+ {
+  "id": 544,
+  "claim": "IFIT1 restricts viral replication by sequestrating mis-capped viral RNAs.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.7654,
+  "bm25": 21.75,
+  "wcov": 0.33,
+  "top_doc": 6820680
+ },
+ {
+  "id": 549,
+  "claim": "IRG1 has antiviral effects against neurotropic viruses.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.6665,
+  "bm25": 35.47,
+  "wcov": 0.957,
+  "top_doc": 9433958
+ },
+ {
+  "id": 551,
+  "claim": "ITAM phosphorylation prevents the transfer of the T cell receptor (TCR) signal from the echo-domain to the cytoplasmic tail of the T cell receptor (TCR).",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.4351,
+  "bm25": 48.97,
+  "wcov": 0.456,
+  "top_doc": 8903143
+ },
+ {
+  "id": 552,
+  "claim": "IgA plasma cells that are specific for transglutaminase 2 accumulate in the duodenal mucosa on commencement of a gluten-free diet.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.3415,
+  "bm25": 38.42,
+  "wcov": 0.573,
+  "top_doc": 1471041
+ },
+ {
+  "id": 554,
+  "claim": "Immune complex triggered cell death leads to extracellular release of neutrophil protein HMGB1.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.9779,
+  "bm25": 27.14,
+  "wcov": 0.435,
+  "top_doc": 52925737
+ },
+ {
+  "id": 560,
+  "claim": "Immune responses result in the development of inflammatory Th17 cells and anti-inflammatory iTregs.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.0496,
+  "bm25": 24.21,
+  "wcov": 0.565,
+  "top_doc": 22517564
+ },
+ {
+  "id": 569,
+  "claim": "In adult tissue, most T cells are memory T cells.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2212,
+  "bm25": 18.7,
+  "wcov": 0.847,
+  "top_doc": 23460562
+ },
+ {
+  "id": 575,
+  "claim": "In domesticated populations of Saccharomyces cerevisiae, whole chromosome aneuploidy is very uncommon.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.6607,
+  "bm25": 19.12,
+  "wcov": 0.278,
+  "top_doc": 16686383
+ },
+ {
+  "id": 577,
+  "claim": "In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.9085,
+  "bm25": 31.77,
+  "wcov": 0.273,
+  "top_doc": 23777820
+ },
+ {
+  "id": 578,
+  "claim": "In mouse models, the loss of CSF1R facilitates MOZ-TIF2-induced leuekmogenesis.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.5443,
+  "bm25": 14.84,
+  "wcov": 0.247,
+  "top_doc": 8764879
+ },
+ {
+  "id": 587,
+  "claim": "In transgenic mice harboring green florescent protein under the control of the Sox2 promoter, less than ten percent of the cells with green florescent colocalize with cell proliferation markers.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.969,
+  "bm25": 32.92,
+  "wcov": 0.311,
+  "top_doc": 7142113
+ },
+ {
+  "id": 589,
+  "claim": "In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.3627,
+  "bm25": 74.93,
+  "wcov": 0.864,
+  "top_doc": 10984005
+ },
+ {
+  "id": 593,
+  "claim": "Incidence of heart failure decreased by 10% in women since 1979.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3247,
+  "bm25": 31.11,
+  "wcov": 0.703,
+  "top_doc": 19675911
+ },
+ {
+  "id": 597,
+  "claim": "Incidence rates of cervical cancer have decreased.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3106,
+  "bm25": 23.51,
+  "wcov": 0.84,
+  "top_doc": 25742130
+ },
+ {
+  "id": 598,
+  "claim": "Incidence rates of cervical cancer have increased due to nationwide screening programs based primarily on cytology to detect uterine cervical cancer.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2949,
+  "bm25": 48.07,
+  "wcov": 0.333,
+  "top_doc": 27446873
+ },
+ {
+  "id": 613,
+  "claim": "Increased microtubule acetylation repairs LRRK2 Roc-COR domain mutation induced locomotor deficits.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.0587,
+  "bm25": 66.17,
+  "wcov": 0.735,
+  "top_doc": 9638032
+ },
+ {
+  "id": 619,
+  "claim": "Increased vessel density along with a reduction in fibrosis decreases the efficacy of chemotherapy treatments.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.7604,
+  "bm25": 18.54,
+  "wcov": 0.39,
+  "top_doc": 6673421
+ },
+ {
+  "id": 623,
+  "claim": "Individuals with low serum vitamin D concentrations have increased risk of multiple sclerosis.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.4335,
+  "bm25": 31.67,
+  "wcov": 0.8,
+  "top_doc": 25599283
+ },
+ {
+  "id": 628,
+  "claim": "Infection of human T-cell lymphotropic virus type 1 is most frequent in individuals of African origin.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.8287,
+  "bm25": 22.74,
+  "wcov": 0.374,
+  "top_doc": 22705234
+ },
+ {
+  "id": 636,
+  "claim": "Inositol lipid 3-phosphatase PTEN converts Ptdlns(3,4)P 2 into phosphatidylinositol 4-phosphate.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9206,
+  "bm25": 28.07,
+  "wcov": 0.359,
+  "top_doc": 24294572
+ },
+ {
+  "id": 637,
+  "claim": "Input from  mental and physical health care professionals is effective at decreasing homelessness.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.9126,
+  "bm25": 25.61,
+  "wcov": 0.4,
+  "top_doc": 73473433
+ },
+ {
+  "id": 641,
+  "claim": "Insomnia can be effectively treated with cognitive behavioral therapy.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1743,
+  "bm25": 25.74,
+  "wcov": 0.66,
+  "top_doc": 5912283
+ },
+ {
+  "id": 644,
+  "claim": "Insulin increases risk of severe kidney failure.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.2432,
+  "bm25": 22.75,
+  "wcov": 0.788,
+  "top_doc": 24921368
+ },
+ {
+  "id": 649,
+  "claim": "Integrating classroom-based collaborative learning with Web-based collaborative learning leads to subpar class performance",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.7075,
+  "bm25": 25.16,
+  "wcov": 0.204,
+  "top_doc": 3202143
+ },
+ {
+  "id": 659,
+  "claim": "Ivermectin is used to treat lymphatic filariasis.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.8644,
+  "bm25": 14.96,
+  "wcov": 0.565,
+  "top_doc": 1215116
+ },
+ {
+  "id": 660,
+  "claim": "Ivermectin is used to treat onchocerciasis.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.5916,
+  "bm25": 8.44,
+  "wcov": 0.423,
+  "top_doc": 1215116
+ },
+ {
+  "id": 674,
+  "claim": "LDL cholesterol has no involvement in the development of cardiovascular disease.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2904,
+  "bm25": 26.76,
+  "wcov": 0.755,
+  "top_doc": 2095573
+ },
+ {
+  "id": 684,
+  "claim": "Lack of clpC does not affect sporulation efficiency in Bacillus subtilis cells.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.0802,
+  "bm25": 30.99,
+  "wcov": 0.461,
+  "top_doc": 4942718
+ },
+ {
+  "id": 690,
+  "claim": "Less than 10% of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.633,
+  "bm25": 17.1,
+  "wcov": 0.291,
+  "top_doc": 18750453
+ },
+ {
+  "id": 691,
+  "claim": "Leukemia associated Rho guanine nucleotide-exchange factor represses RhoA in response to SRC activation.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.2662,
+  "bm25": 31.73,
+  "wcov": 0.632,
+  "top_doc": 10991183
+ },
+ {
+  "id": 692,
+  "claim": "Leuko-increased blood increases infectious complications in red blood cell transfusion.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9726,
+  "bm25": 25.37,
+  "wcov": 0.465,
+  "top_doc": 24088502
+ },
+ {
+  "id": 693,
+  "claim": "Leuko-reduced blood reduces infectious complications in red blood cell transfusion.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9625,
+  "bm25": 25.37,
+  "wcov": 0.455,
+  "top_doc": 24088502
+ },
+ {
+  "id": 700,
+  "claim": "Localization of PIN1 in the Arabidopsis embryo does not require VPS9a",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.8834,
+  "bm25": 19.41,
+  "wcov": 0.495,
+  "top_doc": 16557565
+ },
+ {
+  "id": 702,
+  "claim": "Localization of PIN1 in the roots of Arabidopsis does not require VPS9a",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.1811,
+  "bm25": 26.78,
+  "wcov": 0.646,
+  "top_doc": 16557565
+ },
+ {
+  "id": 715,
+  "claim": "Low expression of miR7a does represses target genes and exerts a biological function in ovaries.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.7061,
+  "bm25": 18.49,
+  "wcov": 0.336,
+  "top_doc": 16550075
+ },
+ {
+  "id": 716,
+  "claim": "Low expression of miR7a exerts a biological function in testis.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.5578,
+  "bm25": 11.1,
+  "wcov": 0.336,
+  "top_doc": 27949347
+ },
+ {
+  "id": 718,
+  "claim": "Low nucleosome occupancy correlates with low methylation levels across species.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.8407,
+  "bm25": 21.84,
+  "wcov": 0.404,
+  "top_doc": 17587795
+ },
+ {
+  "id": 721,
+  "claim": "Lupus-prone mice infected with curliproducing bacteria have higher autoantibody titers compared to controls.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.5325,
+  "bm25": 41.27,
+  "wcov": 0.707,
+  "top_doc": 1834762
+ },
+ {
+  "id": 723,
+  "claim": "Ly49Q directs the organization of neutrophil migration to inflammation sites by regulating membrane raft functions.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.0862,
+  "bm25": 64.21,
+  "wcov": 0.802,
+  "top_doc": 5531479
+ },
+ {
+  "id": 727,
+  "claim": "Ly6C hi monocytes have a lower inflammatory capacity compared to their Ly6C lo counterparts.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.5209,
+  "bm25": 46.3,
+  "wcov": 0.595,
+  "top_doc": 22406695
+ },
+ {
+  "id": 728,
+  "claim": "Ly6C hi monocytes have a lower inflammatory capacity than Ly6C lo monocytes.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.8478,
+  "bm25": 55.33,
+  "wcov": 0.741,
+  "top_doc": 22406695
+ },
+ {
+  "id": 729,
+  "claim": "Lymphadenopathy is observed in knockin mouse lacking the SHP-2 MAPK pathway.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.958,
+  "bm25": 25.47,
+  "wcov": 0.449,
+  "top_doc": 18038250
+ },
+ {
+  "id": 742,
+  "claim": "Macrolides have no protective effect against myocardial infarction.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.4842,
+  "bm25": 31.52,
+  "wcov": 0.854,
+  "top_doc": 32159283
+ },
+ {
+  "id": 743,
+  "claim": "Macrolides protect against myocardial infarction.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3288,
+  "bm25": 26.6,
+  "wcov": 0.797,
+  "top_doc": 32159283
+ },
+ {
+  "id": 744,
+  "claim": "Macropinocytosis contributes to a cell's supply of amino acids via the intracellular uptake of protein.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.5625,
+  "bm25": 41.58,
+  "wcov": 0.731,
+  "top_doc": 4138659
+ },
+ {
+  "id": 756,
+  "claim": "Many proteins in human cells can be post-translationally modified at lysine residues via acetylation.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2357,
+  "bm25": 32.42,
+  "wcov": 0.587,
+  "top_doc": 17919731
+ },
+ {
+  "id": 759,
+  "claim": "Mathematical models predict that using Artemisinin-based combination therapy over nongametocytocidal drugs have a dramatic impact in reducing malaria transmission.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.4798,
+  "bm25": 41.88,
+  "wcov": 0.642,
+  "top_doc": 1805641
+ },
+ {
+  "id": 768,
+  "claim": "Mercaptopurine is anabolized into the inactive methylmercaptopurine by thiopurine methyltrasnferase (TPMT).",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.8881,
+  "bm25": 25.38,
+  "wcov": 0.38,
+  "top_doc": 19497526
+ },
+ {
+  "id": 770,
+  "claim": "Metastatic colorectal cancer treated with a single agent fluoropyrimidines resulted in reduced efficacy and lower quality of life when compared with oxaliplatin-based chemotherapy in elderly patients.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.485,
+  "bm25": 43.1,
+  "wcov": 0.623,
+  "top_doc": 15476777
+ },
+ {
+  "id": 775,
+  "claim": "Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) reveal increased sensitivity to ionizing radiation (IR).",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.0808,
+  "bm25": 31.15,
+  "wcov": 0.458,
+  "top_doc": 3173489
+ },
+ {
+  "id": 781,
+  "claim": "Mice that lack Interferon-γ or its receptor exhibit high resistance to experimental autoimmune myocarditis.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2249,
+  "bm25": 31.26,
+  "wcov": 0.6,
+  "top_doc": 8246922
+ },
+ {
+  "id": 783,
+  "claim": "Mice without IFN-γ or its receptor are resistant to EAM induced with α-MyHC/CFA.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.937,
+  "bm25": 26.7,
+  "wcov": 0.403,
+  "top_doc": 39084565
+ },
+ {
+  "id": 784,
+  "claim": "MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9703,
+  "bm25": 24.64,
+  "wcov": 0.478,
+  "top_doc": 23535770
+ },
+ {
+  "id": 785,
+  "claim": "Microarray results from culture-amplified mixtures of serotypes correlate poorly with microarray results from uncultured mixtures.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 1.0003,
+  "bm25": 33.15,
+  "wcov": 0.337,
+  "top_doc": 54440
+ },
+ {
+  "id": 793,
+  "claim": "Mitochondria are uninvolved in apoptosis.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.7629,
+  "bm25": 12.99,
+  "wcov": 0.503,
+  "top_doc": 8551160
+ },
+ {
+  "id": 800,
+  "claim": "Modifying the epigenome in the brain affects the normal human aging process by affecting certain genes related to neurogenesis.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.8334,
+  "bm25": 22.54,
+  "wcov": 0.383,
+  "top_doc": 9291668
+ },
+ {
+  "id": 805,
+  "claim": "Monoclonal antibody targeting of N-cadherin inhibits metastasis.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.8166,
+  "bm25": 40.83,
+  "wcov": 1.0,
+  "top_doc": 22180793
+ },
+ {
+  "id": 808,
+  "claim": "Most termination events in Okazaki fragments are sequence specific.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1185,
+  "bm25": 24.07,
+  "wcov": 0.637,
+  "top_doc": 36606083
+ },
+ {
+  "id": 811,
+  "claim": "Mutant mice lacking SVCT2 have greatly increased ascorbic acid levels in both brain and adrenals.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3589,
+  "bm25": 39.0,
+  "wcov": 0.579,
+  "top_doc": 19799455
+ },
+ {
+  "id": 814,
+  "claim": "Mutations in G-Beta protein GNB2 are present in many cancers, resulting in loss of interaction with G-alpha subunits and concomitant activation of AKT pathway.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.9875,
+  "bm25": 31.68,
+  "wcov": 0.354,
+  "top_doc": 33387953
+ },
+ {
+  "id": 820,
+  "claim": "N-terminal cleavage increases success identifying transcription start sites.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.6427,
+  "bm25": 16.09,
+  "wcov": 0.321,
+  "top_doc": 5116145
+ },
+ {
+  "id": 821,
+  "claim": "N-terminal cleavage reduces success identifying transcription start sites.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.6357,
+  "bm25": 16.09,
+  "wcov": 0.314,
+  "top_doc": 5116145
+ },
+ {
+  "id": 823,
+  "claim": "N348I mutations cause resistance to zidovudine (AZT).",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3999,
+  "bm25": 37.56,
+  "wcov": 0.649,
+  "top_doc": 15319019
+ },
+ {
+  "id": 830,
+  "claim": "NF2 (Merlin) causes phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila by activating LATS1/2 kinases.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.9967,
+  "bm25": 30.26,
+  "wcov": 0.392,
+  "top_doc": 52873726
+ },
+ {
+  "id": 831,
+  "claim": "NF2 (Merlin) prevents phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.6066,
+  "bm25": 18.12,
+  "wcov": 0.244,
+  "top_doc": 12737132
+ },
+ {
+  "id": 832,
+  "claim": "NFAT4 activation requires IP3R-mediated Ca2+ mobilization.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.5959,
+  "bm25": 38.51,
+  "wcov": 0.826,
+  "top_doc": 30303335
+ },
+ {
+  "id": 834,
+  "claim": "NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.6269,
+  "bm25": 14.18,
+  "wcov": 0.343,
+  "top_doc": 7155555
+ },
+ {
+  "id": 837,
+  "claim": "NR5A2 is important in development of endometrial tissues.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2636,
+  "bm25": 22.76,
+  "wcov": 0.808,
+  "top_doc": 15928989
+ },
+ {
+  "id": 839,
+  "claim": "Nanoparticles can be targeted against specific cell types by incorporating aptamers into lipid nanoparticles.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.8589,
+  "bm25": 29.81,
+  "wcov": 0.263,
+  "top_doc": 169264
+ },
+ {
+  "id": 845,
+  "claim": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.1196,
+  "bm25": 55.98,
+  "wcov": 1.0,
+  "top_doc": 17741440
+ },
+ {
+  "id": 847,
+  "claim": "New drugs for tuberculosis often do not penetrate the necrotic portion of a tuberculosis lesion in high concentrations.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.5006,
+  "bm25": 43.93,
+  "wcov": 0.622,
+  "top_doc": 16787954
+ },
+ {
+  "id": 852,
+  "claim": "Non-invasive ventilation use should be decreased if there is inadequate response to conventional treatment.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9821,
+  "bm25": 27.94,
+  "wcov": 0.423,
+  "top_doc": 13843341
+ },
+ {
+  "id": 859,
+  "claim": "Normal expression of RUNX1 has tumor-promoting effects.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.7492,
+  "bm25": 15.28,
+  "wcov": 0.444,
+  "top_doc": 22049489
+ },
+ {
+  "id": 870,
+  "claim": "Obesity decreases life quality.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.9758,
+  "bm25": 13.61,
+  "wcov": 0.704,
+  "top_doc": 43220289
+ },
+ {
+  "id": 873,
+  "claim": "Obesity is determined solely by environmental factors.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.949,
+  "bm25": 13.27,
+  "wcov": 0.684,
+  "top_doc": 12658073
+ },
+ {
+  "id": 879,
+  "claim": "Occupancy of ribosomes by IncRNAs do not make functional peptides.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.0853,
+  "bm25": 28.2,
+  "wcov": 0.521,
+  "top_doc": 8426046
+ },
+ {
+  "id": 880,
+  "claim": "Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.734,
+  "bm25": 18.88,
+  "wcov": 0.356,
+  "top_doc": 8426046
+ },
+ {
+  "id": 882,
+  "claim": "Omnivores produce less trimethylamine N-oxide from dietary I-carnitine than vegetarians.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.8938,
+  "bm25": 24.45,
+  "wcov": 0.405,
+  "top_doc": 14803797
+ },
+ {
+  "id": 887,
+  "claim": "Only a minority of cells survive development after differentiation into stress-resistant spores.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.6982,
+  "bm25": 17.67,
+  "wcov": 0.345,
+  "top_doc": 2140513
+ },
+ {
+  "id": 903,
+  "claim": "PD-1 triggering on monocytes reduces IL-10 production by monocytes.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.864,
+  "bm25": 50.12,
+  "wcov": 0.862,
+  "top_doc": 10648422
+ },
+ {
+  "id": 904,
+  "claim": "PDPN promotes efficient motility along stromal surfaces by activating the C-type lectin receptor to rearrange the actin cytoskeleton in dendritic cells.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.9045,
+  "bm25": 100.63,
+  "wcov": 0.892,
+  "top_doc": 7370282
+ },
+ {
+  "id": 907,
+  "claim": "PGE 2 promotes intestinal tumor growth by altering the expression of tumor suppressing and DNA repair genes.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.4861,
+  "bm25": 44.23,
+  "wcov": 0.601,
+  "top_doc": 6923961
+ },
+ {
+  "id": 911,
+  "claim": "PKG-la plays an essential role in expression of pain hypersensitivity in PGK-la knockout mice.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3867,
+  "bm25": 33.44,
+  "wcov": 0.718,
+  "top_doc": 11254556
+ },
+ {
+  "id": 913,
+  "claim": "PPAR-RXRs are inhibited by PPAR ligands.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.8603,
+  "bm25": 17.98,
+  "wcov": 0.501,
+  "top_doc": 9956893
+ },
+ {
+  "id": 914,
+  "claim": "PPAR-RXRs can be activated by PPAR ligands.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.7512,
+  "bm25": 14.75,
+  "wcov": 0.456,
+  "top_doc": 56486733
+ },
+ {
+  "id": 921,
+  "claim": "Participating in six months of physical activity improves cognitive functioning.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.8149,
+  "bm25": 20.28,
+  "wcov": 0.409,
+  "top_doc": 1642727
+ },
+ {
+  "id": 922,
+  "claim": "Patients in stable partnerships have a faster progression from HIV to AIDS.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1763,
+  "bm25": 30.84,
+  "wcov": 0.559,
+  "top_doc": 17077004
+ },
+ {
+  "id": 936,
+  "claim": "Peroxynitrite is required for nitration of TCR/CD8.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.6058,
+  "bm25": 34.65,
+  "wcov": 0.913,
+  "top_doc": 5483793
+ },
+ {
+  "id": 956,
+  "claim": "Pleiotropic coupling of GLP-1R to intracellular effectors promotes distinct profiles of cellular signaling.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.7081,
+  "bm25": 19.04,
+  "wcov": 0.327,
+  "top_doc": 32697244
+ },
+ {
+  "id": 957,
+  "claim": "Podocytes are motile and migrate in the presence of injury.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.7352,
+  "bm25": 17.78,
+  "wcov": 0.38,
+  "top_doc": 13492264
+ },
+ {
+  "id": 960,
+  "claim": "Polymeal nutrition reduces cardiovascular mortality.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9727,
+  "bm25": 23.88,
+  "wcov": 0.495,
+  "top_doc": 8780599
+ },
+ {
+  "id": 967,
+  "claim": "Pretreatment with the Arp2/3 inhibitor CK-666 affects lamelliopodia formation.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.611,
+  "bm25": 16.36,
+  "wcov": 0.284,
+  "top_doc": 2119889
+ },
+ {
+  "id": 971,
+  "claim": "Primary cervical cancer screening with HPV detection has higher longitudinal sensitivity than conventional cytology to detect cervical intraepithelial neoplasia grade 2.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.2672,
+  "bm25": 78.77,
+  "wcov": 0.692,
+  "top_doc": 27446873
+ },
+ {
+  "id": 975,
+  "claim": "Primary pro-inflammatory cytokines induce secondary pro- and anti-inflammatory mediators.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.9344,
+  "bm25": 22.65,
+  "wcov": 0.481,
+  "top_doc": 34378726
+ },
+ {
+  "id": 982,
+  "claim": "Proteins synthesized at the growth cone are ubiquitinated at a higher rate than proteins from the cell body.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1562,
+  "bm25": 32.64,
+  "wcov": 0.503,
+  "top_doc": 2988714
+ },
+ {
+  "id": 985,
+  "claim": "Pseudogene PTENP1 regulates the expression of PTEN by functioning as an miRNA decoy.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.4411,
+  "bm25": 41.41,
+  "wcov": 0.613,
+  "top_doc": 6828370
+ },
+ {
+  "id": 993,
+  "claim": "Pyridostatin destabilizes the G - quadruplex in the telomeric region.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.0176,
+  "bm25": 25.73,
+  "wcov": 0.503,
+  "top_doc": 25842866
+ },
+ {
+  "id": 1012,
+  "claim": "Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.2377,
+  "bm25": 66.12,
+  "wcov": 0.915,
+  "top_doc": 9745001
+ },
+ {
+  "id": 1014,
+  "claim": "Rapamycin decreases the concentration of triacylglycerols in fruit flies.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 1.0073,
+  "bm25": 24.63,
+  "wcov": 0.515,
+  "top_doc": 6277638
+ },
+ {
+  "id": 1019,
+  "claim": "Rapid phosphotransfer rates govern fidelity in two component systems",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9702,
+  "bm25": 24.16,
+  "wcov": 0.487,
+  "top_doc": 1225513
+ },
+ {
+  "id": 1020,
+  "claim": "Rapid up-regulation and higher basal expression of interferon-induced genes increase survival of granule cell neurons that are infected by West Nile virus.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1141,
+  "bm25": 33.52,
+  "wcov": 0.444,
+  "top_doc": 10559501
+ },
+ {
+  "id": 1021,
+  "claim": "Rapid up-regulation and higher basal expression of interferon-induced genes reduce survival of granule cell neurons that are infected by West Nile virus.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1065,
+  "bm25": 33.52,
+  "wcov": 0.436,
+  "top_doc": 10559501
+ },
+ {
+  "id": 1024,
+  "claim": "Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.8318,
+  "bm25": 24.79,
+  "wcov": 0.336,
+  "top_doc": 24995939
+ },
+ {
+  "id": 1029,
+  "claim": "Reduced responsiveness to interleukin-2 in regulatory T cells is associated with greater resistance to autoimmune diseases such as Type 1 Diabetes.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2636,
+  "bm25": 34.65,
+  "wcov": 0.571,
+  "top_doc": 13923140
+ },
+ {
+  "id": 1041,
+  "claim": "Replacement of histone H2A with H2A.Z slows gene activation in yeasts by stabilizing +1 nucleosomes.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.5667,
+  "bm25": 52.69,
+  "wcov": 0.513,
+  "top_doc": 9451052
+ },
+ {
+  "id": 1049,
+  "claim": "Ribosomopathies have a low degree of cell and tissue specific pathology.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.69,
+  "bm25": 16.15,
+  "wcov": 0.367,
+  "top_doc": 24737389
+ },
+ {
+  "id": 1062,
+  "claim": "S-nitrosylated GAPDH physiologically transnitrosylates histone deacetylases.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2551,
+  "bm25": 30.71,
+  "wcov": 0.641,
+  "top_doc": 20381484
+ },
+ {
+  "id": 1086,
+  "claim": "Sildenafil improves erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.9887,
+  "bm25": 64.56,
+  "wcov": 0.698,
+  "top_doc": 39281140
+ },
+ {
+  "id": 1088,
+  "claim": "Silencing of Bcl2 is important for the maintenance and progression of tumors.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.7525,
+  "bm25": 15.43,
+  "wcov": 0.444,
+  "top_doc": 5765455
+ },
+ {
+  "id": 1089,
+  "claim": "Smc5/6 engagment drives the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.0221,
+  "bm25": 64.77,
+  "wcov": 0.727,
+  "top_doc": 17628888
+ },
+ {
+  "id": 1099,
+  "claim": "Statins decrease blood cholesterol.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.9827,
+  "bm25": 18.21,
+  "wcov": 0.618,
+  "top_doc": 21557614
+ },
+ {
+  "id": 1100,
+  "claim": "Statins increase blood cholesterol.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.0273,
+  "bm25": 18.21,
+  "wcov": 0.663,
+  "top_doc": 21557614
+ },
+ {
+  "id": 1104,
+  "claim": "Stroke patients with prior use of direct oral anticoagulants have a lower risk of in-hospital mortality than stroke patients with prior use of warfarin.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.8278,
+  "bm25": 95.46,
+  "wcov": 0.918,
+  "top_doc": 3898784
+ },
+ {
+  "id": 1107,
+  "claim": "Subcutaneous fat depots undergo extensive browning processes after cold exposure.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.8778,
+  "bm25": 51.72,
+  "wcov": 0.843,
+  "top_doc": 20532591
+ },
+ {
+  "id": 1110,
+  "claim": "Suboptimal nutrition is not predictive of chronic disease",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9757,
+  "bm25": 15.87,
+  "wcov": 0.658,
+  "top_doc": 756887
+ },
+ {
+  "id": 1121,
+  "claim": "Synaptic activity enhances local release of brain derived neurotrophic factor from postsynaptic dendrites.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3393,
+  "bm25": 35.2,
+  "wcov": 0.635,
+  "top_doc": 10790846
+ },
+ {
+  "id": 1130,
+  "claim": "T regulatory cells (tTregs) lacking αvβ8 are more adept at suppressing pathogenic T-cell responses during active inflammation.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.4329,
+  "bm25": 39.97,
+  "wcov": 0.633,
+  "top_doc": 17997584
+ },
+ {
+  "id": 1132,
+  "claim": "TCR/CD3 microdomains are a required to induce the immunologic synapse to activate T cells.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2123,
+  "bm25": 30.73,
+  "wcov": 0.598,
+  "top_doc": 6936141
+ },
+ {
+  "id": 1137,
+  "claim": "TNFAIP3 is a tumor suppressor in glioblastoma.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.4151,
+  "bm25": 20.76,
+  "wcov": 1.0,
+  "top_doc": 33370
+ },
+ {
+  "id": 1140,
+  "claim": "Taking 400mg of α-tocopheryl acetate helps to prevent prostate cancer.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.5723,
+  "bm25": 14.43,
+  "wcov": 0.284,
+  "top_doc": 8702697
+ },
+ {
+  "id": 1144,
+  "claim": "Taxation of sugar-sweetened beverages had no effect on the incidence rate of type II diabetes in India.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.9889,
+  "bm25": 56.9,
+  "wcov": 0.851,
+  "top_doc": 10071552
+ },
+ {
+  "id": 1146,
+  "claim": "Teaching hospitals do not provide better care than non-teaching hospitals.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.4551,
+  "bm25": 38.98,
+  "wcov": 0.675,
+  "top_doc": 13906581
+ },
+ {
+  "id": 1150,
+  "claim": "Tetraspanin-3 is a causative factor in the development of acute myelogenous leukemia",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.0559,
+  "bm25": 24.8,
+  "wcov": 0.56,
+  "top_doc": 11369420
+ },
+ {
+  "id": 1163,
+  "claim": "The DdrB protein from Deinococcus radiodurans is an alternative SSB.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.6051,
+  "bm25": 43.15,
+  "wcov": 0.742,
+  "top_doc": 15305881
+ },
+ {
+  "id": 1175,
+  "claim": "The PPR MDA5 has two N-terminal CARD domains.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.6753,
+  "bm25": 16.64,
+  "wcov": 0.342,
+  "top_doc": 22191759
+ },
+ {
+  "id": 1179,
+  "claim": "The PRR MDA5 has a central DExD/H RNA helices domain.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.1653,
+  "bm25": 31.2,
+  "wcov": 0.541,
+  "top_doc": 10627801
+ },
+ {
+  "id": 1180,
+  "claim": "The PRR MDA5 is a sensor of RNA virus infection.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.296,
+  "bm25": 27.62,
+  "wcov": 0.744,
+  "top_doc": 44366096
+ },
+ {
+  "id": 1185,
+  "claim": "The US health care system can save up to $750 million if 7% of patients waiting for kidney transplants participate in the optimized national kidney paired donation program.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.4633,
+  "bm25": 84.33,
+  "wcov": 0.777,
+  "top_doc": 16737210
+ },
+ {
+  "id": 1187,
+  "claim": "The YAP1 and TEAD complex tanslocates into the nucleus where it interacts with transcription factors and DNA-binding proteins that modulate target gene transcription.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1149,
+  "bm25": 35.58,
+  "wcov": 0.403,
+  "top_doc": 52873726
+ },
+ {
+  "id": 1191,
+  "claim": "The amount of publicly available DNA data doubles every 10 years.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.7362,
+  "bm25": 16.67,
+  "wcov": 0.403,
+  "top_doc": 36355784
+ },
+ {
+  "id": 1194,
+  "claim": "The arm density of TatAd complexes is due to structural rearrangements within Class1 TatAd complexes such as the 'charge zipper mechanism'.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.9733,
+  "bm25": 38.02,
+  "wcov": 0.213,
+  "top_doc": 24706198
+ },
+ {
+  "id": 1196,
+  "claim": "The availability of safe places to study is effective at decreasing homelessness.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.5181,
+  "bm25": 14.93,
+  "wcov": 0.22,
+  "top_doc": 154243324
+ },
+ {
+  "id": 1197,
+  "claim": "The availability of safe places to study is not effective at decreasing homelessness.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.5656,
+  "bm25": 16.07,
+  "wcov": 0.244,
+  "top_doc": 154243324
+ },
+ {
+  "id": 1199,
+  "claim": "The benefits of colchicine were achieved with effective widespread use of secondary prevention strategies such as high-dose statins.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.0939,
+  "bm25": 33.84,
+  "wcov": 0.417,
+  "top_doc": 7454794
+ },
+ {
+  "id": 1200,
+  "claim": "The binding orientation of the ML-SA1 activator at hTRPML2 is different from the binding orientation of the ML-SA1 activator at hTRPML1.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.9434,
+  "bm25": 30.34,
+  "wcov": 0.337,
+  "top_doc": 15472716
+ },
+ {
+  "id": 1202,
+  "claim": "The center of the granuloma in an immune cell induces a pro-inflammatory immune response.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9481,
+  "bm25": 23.0,
+  "wcov": 0.488,
+  "top_doc": 34615397
+ },
+ {
+  "id": 1204,
+  "claim": "The combination of H3K4me3 and H3K79me2 is found in quiescent hair follicle stem cells.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.1206,
+  "bm25": 30.63,
+  "wcov": 0.508,
+  "top_doc": 31141365
+ },
+ {
+  "id": 1207,
+  "claim": "The composition of myosin-II isoform switches from the polarizable B isoform to the more homogenous A isoform during hematopoietic differentiation.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.3432,
+  "bm25": 41.56,
+  "wcov": 0.512,
+  "top_doc": 18909530
+ },
+ {
+  "id": 1213,
+  "claim": "The deregulated and prolonged activation of monocytes has deleterious effects in inflammatory diseases.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.8492,
+  "bm25": 16.5,
+  "wcov": 0.519,
+  "top_doc": 23901235
+ },
+ {
+  "id": 1216,
+  "claim": "The extracellular domain of TMEM27 is cleaved in human beta cells.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.8404,
+  "bm25": 44.83,
+  "wcov": 0.944,
+  "top_doc": 24142891
+ },
+ {
+  "id": 1221,
+  "claim": "The genomic aberrations found in matasteses are very similar to those found in the primary tumor.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.7879,
+  "bm25": 21.16,
+  "wcov": 0.365,
+  "top_doc": 21479575
+ },
+ {
+  "id": 1225,
+  "claim": "The locus rs647161 is associated with colorectal carcinoma.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.8945,
+  "bm25": 16.07,
+  "wcov": 0.573,
+  "top_doc": 9650982
+ },
+ {
+  "id": 1226,
+  "claim": "The loss of the TET protein functions may have dire biological consequences, such as myeloid cancers.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.7769,
+  "bm25": 22.19,
+  "wcov": 0.333,
+  "top_doc": 11951999
+ },
+ {
+  "id": 1232,
+  "claim": "The minor G allele of FOXO3 is related to more severe symptoms of Crohn's Disease.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1046,
+  "bm25": 27.35,
+  "wcov": 0.558,
+  "top_doc": 13905670
+ },
+ {
+  "id": 1241,
+  "claim": "The myocardial lineage develops from cardiac progenitors of mesodermal origin.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9306,
+  "bm25": 21.82,
+  "wcov": 0.494,
+  "top_doc": 6148876
+ },
+ {
+  "id": 1245,
+  "claim": "The one-child policy has been successful in lowering population growth.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.5531,
+  "bm25": 12.69,
+  "wcov": 0.299,
+  "top_doc": 202259
+ },
+ {
+  "id": 1259,
+  "claim": "The relationship between a breast cancer patient's capacity to metabolize tamoxifen and treatment outcome is dependent on the patient's genetic make-up.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.8942,
+  "bm25": 26.46,
+  "wcov": 0.365,
+  "top_doc": 12438901
+ },
+ {
+  "id": 1262,
+  "claim": "The repair of Cas9-induced double strand breaks in human DNA is error-prone.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1885,
+  "bm25": 31.44,
+  "wcov": 0.56,
+  "top_doc": 12552297
+ },
+ {
+  "id": 1266,
+  "claim": "The risk of breast cancer among parous women increases with placental weight of pregnancies, and this association is strongest for premenopausal breast cancer.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.5825,
+  "bm25": 53.09,
+  "wcov": 0.521,
+  "top_doc": 37480103
+ },
+ {
+  "id": 1270,
+  "claim": "The risk of male prisoners harming themselves is ten times that of female prisoners.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.6728,
+  "bm25": 48.31,
+  "wcov": 0.707,
+  "top_doc": 13900610
+ },
+ {
+  "id": 1271,
+  "claim": "The severity of cardiac involvement in amyloidosis can be described by the degree of transmurality of late gadolinium enhancement in MRI.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.4635,
+  "bm25": 45.31,
+  "wcov": 0.557,
+  "top_doc": 13768432
+ },
+ {
+  "id": 1272,
+  "claim": "The single flash-evoked ERG b-wave is generated by activity of ON-bipolar cells.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 1.0033,
+  "bm25": 25.1,
+  "wcov": 0.501,
+  "top_doc": 24760136
+ },
+ {
+  "id": 1273,
+  "claim": "The sliding activity of kinesin-8 protein Kip3 promotes bipolar spindle assembly.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.4942,
+  "bm25": 76.49,
+  "wcov": 0.964,
+  "top_doc": 11041152
+ },
+ {
+  "id": 1274,
+  "claim": "The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.9048,
+  "bm25": 67.68,
+  "wcov": 0.551,
+  "top_doc": 4406819
+ },
+ {
+  "id": 1278,
+  "claim": "The treatment of cancer patients with co-IR blockade does not cause any adverse autoimmune events.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.7901,
+  "bm25": 20.01,
+  "wcov": 0.39,
+  "top_doc": 11254040
+ },
+ {
+  "id": 1279,
+  "claim": "The treatment of cancer patients with co-IR blockade precipitates adverse autoimmune events.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.7709,
+  "bm25": 17.32,
+  "wcov": 0.425,
+  "top_doc": 3825750
+ },
+ {
+  "id": 1280,
+  "claim": "The ureABIEFGH gene cluster encodes urease maturation proteins : UreD/UreH, UreE, UreF, and UreG.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 2.1149,
+  "bm25": 72.43,
+  "wcov": 0.666,
+  "top_doc": 29214508
+ },
+ {
+  "id": 1281,
+  "claim": "The ureABIEFGH gene cluster is induced by nickel (II) ion.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.7865,
+  "bm25": 15.94,
+  "wcov": 0.468,
+  "top_doc": 29214508
+ },
+ {
+  "id": 1282,
+  "claim": "Therapeutic use of the drug Dapsone to treat pyoderma gangrenous is based on anecdotal evidence.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.764,
+  "bm25": 20.33,
+  "wcov": 0.357,
+  "top_doc": 23649163
+ },
+ {
+  "id": 1290,
+  "claim": "There is an inverse relationship between hip fractures and statin use.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.5889,
+  "bm25": 37.87,
+  "wcov": 0.831,
+  "top_doc": 4687948
+ },
+ {
+  "id": 1292,
+  "claim": "There is no association between HNF4A mutations and diabetes risks.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.0651,
+  "bm25": 25.02,
+  "wcov": 0.565,
+  "top_doc": 56893404
+ },
+ {
+  "id": 1298,
+  "claim": "Thigh-length graduated compression stockings (GCS) did not reduce deep vein thrombosis in patients admitted to hospital who are immobile because of acute stroke.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 3.2567,
+  "bm25": 115.76,
+  "wcov": 0.942,
+  "top_doc": 11718220
+ },
+ {
+  "id": 1303,
+  "claim": "Tirasemtiv has no effect on fast-twitch muscle.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.7309,
+  "bm25": 12.94,
+  "wcov": 0.472,
+  "top_doc": 33554389
+ },
+ {
+  "id": 1316,
+  "claim": "Transferred UCB T cells acquire a memory-like phenotype in recipients.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.8365,
+  "bm25": 22.84,
+  "wcov": 0.38,
+  "top_doc": 43587663
+ },
+ {
+  "id": 1319,
+  "claim": "Transplanted human glial cells can differentiate within the host animal.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.0775,
+  "bm25": 20.58,
+  "wcov": 0.666,
+  "top_doc": 14192687
+ },
+ {
+  "id": 1320,
+  "claim": "Transplanted human glial progenitor cells are incapable of forming a neural network with host animals' neurons.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9492,
+  "bm25": 27.45,
+  "wcov": 0.4,
+  "top_doc": 16284655
+ },
+ {
+  "id": 1332,
+  "claim": "Tumor necrosis factor alpha (TNF-α) and interleukin-1 (IL-1) are pro-inflammatory cytokines that inhibit IL-6 and IL-10.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.2741,
+  "bm25": 39.11,
+  "wcov": 0.492,
+  "top_doc": 16488405
+ },
+ {
+  "id": 1335,
+  "claim": "UCB T cells maintain high TCR diversity after transplantation.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1724,
+  "bm25": 29.04,
+  "wcov": 0.592,
+  "top_doc": 27910499
+ },
+ {
+  "id": 1336,
+  "claim": "UCB T cells reduce TCR diversity after transplantation.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.1066,
+  "bm25": 26.88,
+  "wcov": 0.569,
+  "top_doc": 27910499
+ },
+ {
+  "id": 1337,
+  "claim": "Ubiquitin ligase UBC13 generates a K63-linked polyubiquitin moiety at PCNA K164.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2903,
+  "bm25": 38.16,
+  "wcov": 0.527,
+  "top_doc": 20231138
+ },
+ {
+  "id": 1339,
+  "claim": "Ultrasound guidance significantly raises the number of traumatic procedures when attempting needle insertion.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.7833,
+  "bm25": 56.2,
+  "wcov": 0.659,
+  "top_doc": 15482274
+ },
+ {
+  "id": 1344,
+  "claim": "Up-regulation of the p53 pathway and related molecular events casues cancer resistance and results in a significantly shortened lifespan marked by senescent cells and accelerated organismal aging.",
+  "gold_answerable": false,
+  "pred_answer": true,
+  "score": 1.0482,
+  "bm25": 35.77,
+  "wcov": 0.333,
+  "top_doc": 9559146
+ },
+ {
+  "id": 1352,
+  "claim": "Upregulation of mosGCTL-1 is induced upon infection with West Nile virus.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.7427,
+  "bm25": 47.7,
+  "wcov": 0.789,
+  "top_doc": 12885341
+ },
+ {
+  "id": 1359,
+  "claim": "Varenicline monotherapy is more effective after 12 weeks of treatment compared to combination nicotine replacement therapies with varenicline or bupropion.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 2.1608,
+  "bm25": 74.28,
+  "wcov": 0.675,
+  "top_doc": 11614737
+ },
+ {
+  "id": 1362,
+  "claim": "Venules have a larger lumen diameter than arterioles.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.782,
+  "bm25": 19.62,
+  "wcov": 0.39,
+  "top_doc": 23513718
+ },
+ {
+  "id": 1363,
+  "claim": "Venules have a thinner or absent smooth layer compared to arterioles.",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.7537,
+  "bm25": 16.12,
+  "wcov": 0.431,
+  "top_doc": 8290953
+ },
+ {
+  "id": 1368,
+  "claim": "Vitamin D deficiency effects the term of delivery.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.2196,
+  "bm25": 21.48,
+  "wcov": 0.79,
+  "top_doc": 13312471
+ },
+ {
+  "id": 1370,
+  "claim": "Vitamin D deficiency is unrelated to birth weight.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.9609,
+  "bm25": 18.38,
+  "wcov": 0.593,
+  "top_doc": 17450673
+ },
+ {
+  "id": 1379,
+  "claim": "Women with a higher birth weight are more likely to develop breast cancer later in life.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.266,
+  "bm25": 31.45,
+  "wcov": 0.637,
+  "top_doc": 37480103
+ },
+ {
+  "id": 1382,
+  "claim": "aPKCz causes tumour enhancement by affecting glutamine metabolism.",
+  "gold_answerable": true,
+  "pred_answer": false,
+  "score": 0.8017,
+  "bm25": 18.66,
+  "wcov": 0.428,
+  "top_doc": 3831884
+ },
+ {
+  "id": 1385,
+  "claim": "cSMAC formation enhances weak ligand signalling.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3144,
+  "bm25": 30.24,
+  "wcov": 0.71,
+  "top_doc": 306006
+ },
+ {
+  "id": 1389,
+  "claim": "mTORC2 regulates intracellular cysteine levels through xCT inhibition.",
+  "gold_answerable": true,
+  "pred_answer": true,
+  "score": 1.3916,
+  "bm25": 38.1,
+  "wcov": 0.63,
+  "top_doc": 23895668
+ },
+ {
+  "id": 1395,
+  "claim": "p16INK4A accumulation is  linked to an abnormal wound response caused by the microinvasive step of advanced Oral Potentially Malignant Lesions (OPMLs).",
+  "gold_answerable": false,
+  "pred_answer": false,
+  "score": 0.4911,
+  "bm25": 16.74,
+  "wcov": 0.156,
+  "top_doc": 13923069
+ }
+]

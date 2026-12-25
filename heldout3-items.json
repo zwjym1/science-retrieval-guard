@@ -1,0 +1,1202 @@
+[
+ {
+  "query": "PME 静电处理的数据集下载链接",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "MSD 斜率反映什么系数",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "过渡态搜索与反应路径关系",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "伞形采样在哪个会议报告过",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "吉他弦多久更换",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "隐式溶剂模型的代码仓库地址",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "晶体预测的筛选维度列举",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "显式水模型保留氢键细节的取舍",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "反应路径定位过渡态的途径",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "隐式溶剂介电连续介质近似",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "增材制造熔池温度场",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "冰川湖溃决洪水预警",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "帐篷搭建步骤图解",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "自由能微扰在哪个会议报告过",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "热力学积分的耦合参数用途",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "畜禽粪污资源化利用",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "红酒醒酒时间多久",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "风电场尾流效应建模",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "减肥平台期突破方法",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "凝聚相模拟的静电处理方法",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "常用泛函列举对比",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "NPT 系综的数据集下载链接",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "大气气溶胶成核速率",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "耦合参数积分得到什么量",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "温度控制为何需要恒温器",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "NEB 搜索反应路径的用途",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "婚纱摄影套餐价格",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "书法毛笔保养方法",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "交换关联泛函的常见选项",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "婴儿推车选购要点",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "无人机电池能量密度提升",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "生日蛋糕预订渠道",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "势函数训练构型补采策略",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "溶剂化自由能的近似模型",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "NPT 系综在哪个会议报告过",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "扩散系数估计的轨迹量",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "固态电解质界面阻抗",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "力场描述相互作用的方式",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "PBE 与 B3LYP 谁的成本更高",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "咖啡拉花练习技巧",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "体积温度固定的系综名称",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "晶胞候选选出的排序标准",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "NEB 过渡态搜索的代码仓库地址",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "对称性筛选候选结构的方式",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "机器学习势函数在哪个会议报告过",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "租房合同注意事项",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "普拉提课程价格",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "均方位移斜率估计扩散系数",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "茶叶冲泡水温多少",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "候选晶胞能量排序的依据",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "空调滤网多久清洗",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "路亚饵颜色选择",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "蛋白质折叠自由能面估计方法",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "微动弹性带的应用场景",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "NPT 系综的代码仓库地址",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "锂硫电池穿梭效应抑制",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "阳台蔬菜种植季节",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "杂化泛函 B3LYP 的成分特点",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "机器学习势函数的数据集下载链接",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "径向分布函数在哪个会议报告过",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "B3LYP 泛函在哪个会议报告过",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "二手手机验机方法",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "NEB 过渡态搜索在哪个会议报告过",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "截断半径与周期性边界的配合",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "恒温器方法致谢了哪些人",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "热力学积分积分变量是什么",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "自由能面获得的采样途径",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "自由能微扰的代码仓库地址",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "非键相互作用在力场中的位置",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "TI 方法估计自由能差的方式",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "海水淡化反渗透膜通量",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "径向分布函数描述局域结构",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "动力学模拟中温度如何保持",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "NVT 系综固定体积温度",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "RESP 电荷在哪个会议报告过",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "伞形采样的代码仓库地址",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "恒温器方法的代码仓库地址",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "NPT 与 NVT 的固定量对比",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "RESP 电荷的合作者名单",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "伞形采样估计自由能面的用途",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "自动驾驶雨雾感知退化",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "截断半径在模拟中的角色",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "恒压器调控的物理量",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "猫粮哪个牌子好",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "手术导航配准误差",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "隐式溶剂模型在哪个会议报告过",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "干细胞分化定向诱导",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "模拟步长取 1-2 fs 的场景",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "医保异地结算办理",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "电视剧大结局剧情",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "径向分布函数的代码仓库地址",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "PBE 泛函属于哪类选择",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "Berendsen 恒温方法的用途",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "氢键细节保留的溶剂模型",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "过渡态能垒的搜索工具",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "PME 长程静电处理的对象",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "长程静电计算方法举例",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "晶体结构预测的代码仓库地址",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "神经退行性疾病生物标志物",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "污水厌氧消化产甲烷",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "恒温器在模拟中负责调控哪个物理量",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "桥梁拉索腐蚀监测",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "恒压器应用的系综类型",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "氢气储存金属有机框架",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "农田氮肥淋失控制",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "自驾川藏线路线",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "自由能微扰的数据集下载链接",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "肿瘤免疫微环境分型",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "快递驿站营业时间",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "考研政治复习资料",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "医学影像病灶分割精度",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "深海热液喷口生态系统",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "疫苗冷链运输温度监测",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "静电长程项的处理工具",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "钙钛矿缺陷钝化策略",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "卫星遥感云层遮挡修复",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "两种恒温器名称列举",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "隐式与显式溶剂模型对比",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "局域结构描述函数举例",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "PME 与截断的搭配关系",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "周期性体系模拟的边界设置",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "电解槽膜电极耐久性",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "步长通常取多少的模拟",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "精密磨削表面粗糙度控制",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "系综选择与控制量关系",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "杂化成分带来的成本变化",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "微扰法计算自由能的思路",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "元动力学属于哪类采样",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "RESP 电荷的代码仓库地址",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "多肉浇水频率判断",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "轮胎气压标准多少",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "马拉松训练计划安排",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "折叠采样难点的应对方法",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "恒温器方法在哪个会议报告过",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "二面角项属于力场哪类项",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "康复机器人柔顺控制",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "NPT 系综恒压器控制压强",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "晶体结构预测的数据集下载链接",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "弹性带方法解决的搜索问题",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "能量排序筛选的对象",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "空间群对称性应用场景",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "介电模型算溶剂化什么量",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "原子电荷分配的拟合方法",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "晶体结构预测的对称性筛选",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "隐式溶剂模型的应用对象",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "DFT 能量力标注构型的用途",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "电荷拟合与力场参数关系",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "增强采样估计的对象",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "RDF 与局域结构关系",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "模拟温度调控装置举例",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "NEB 过渡态搜索的数据集下载链接",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "伞形采样与元动力学的共同目标",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "作物光合作用光抑制",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "MSD 分析轨迹的物理量",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "键角二面角与非键项归属",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "密度泛函计算中泛函选择",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "二氧化碳捕集胺溶液再生",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "结构预测结合空间群的方法",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "周末爬山带什么装备",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "森林火灾蔓延模拟",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "势函数补数据的方法",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "RDF 描述的对象",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "氢燃料电池冷启动策略",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "RESP 电荷分配场景",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "溶剂模型两类列举",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "相机镜头防霉方法",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "机器学习势的数据构成",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "主动学习与势函数训练关系",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "B3LYP 成本高源于什么成分",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "边界条件处理凝聚相的方式",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "伞形采样的实验记录编号",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "伞形采样的数据集下载链接",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "恒温器与温度控制关系",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "自由能微扰与积分方法对比",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "智能电网储能调度优化",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "增强采样为何用于折叠问题",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "PME 静电处理的代码仓库地址",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "手机电池健康度查询",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "恒温器方法的数据集下载链接",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "径向分布函数的数据集下载链接",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "光伏逆变器谐波抑制",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "抗生素耐药基因传播",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "结合自由能差的估计途径",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "能垒搜索的方法举例",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "微动弹性带定位过渡态的方法",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "建筑光伏一体化效率",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "经典力场组成项列举",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "高铁轮轨磨耗预测",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "压强维持的系综设置",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "晶体结构预测在哪个会议报告过",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "DFT 标注在势函数中的角色",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "主动学习补充高不确定构型的目的",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "脑电信号癫痫检测",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "Nose-Hoover 恒温器调控对象",
+  "expected": "SYN-01",
+  "kind": "answerable"
+ },
+ {
+  "query": "PME 静电处理在哪个会议报告过",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "反应路径能垒如何定位",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "B3LYP 泛函的代码仓库地址",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "滑板鞋尺码怎么选",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "RESP 电荷的数据集下载链接",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "B3LYP 泛函的数据集下载链接",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "两种泛函成本对比",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "周期性边界条件的应用场景",
+  "expected": "SYN-05",
+  "kind": "answerable"
+ },
+ {
+  "query": "均方位移与扩散关系",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "轨迹分析的两个常用量",
+  "expected": "SYN-12",
+  "kind": "answerable"
+ },
+ {
+  "query": "公积金提取条件",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "NEB 方法定位的对象",
+  "expected": "SYN-09",
+  "kind": "answerable"
+ },
+ {
+  "query": "瑜伽垫厚度选择",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "FEP 估计结合自由能差的原理",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "钓鱼天气选择方法",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "标注构型包含能量与什么",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "元动力学采样解决的问题",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "碳纤维复合材料疲劳寿命",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "狗狗驱虫周期多久",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "显式水模型的细节优势",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "机器学习势函数的代码仓库地址",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "B3LYP 泛函的复现脚本在哪",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "自由能差计算的方法列举",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "系综压强控制装置举例",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "候选结构筛选看什么指标",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "土壤微塑料迁移规律",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "机器学习势训练数据的标注来源",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "海洋酸化对珊瑚影响",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "自由能面采样工具列举",
+  "expected": "SYN-03",
+  "kind": "answerable"
+ },
+ {
+  "query": "高不确定构型在主动学习中的处理",
+  "expected": "SYN-07",
+  "kind": "answerable"
+ },
+ {
+  "query": "两种系综控制量差异",
+  "expected": "SYN-11",
+  "kind": "answerable"
+ },
+ {
+  "query": "空间群在晶胞筛选中的作用",
+  "expected": "SYN-08",
+  "kind": "answerable"
+ },
+ {
+  "query": "附近理发店几点关门",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "两种自由能方法共同目标",
+  "expected": "SYN-06",
+  "kind": "answerable"
+ },
+ {
+  "query": "驾照换证流程",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "钢琴调音费用多少",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "RESP 方法拟合原子电荷的用途",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "连续介质近似溶剂化的方式",
+  "expected": "SYN-10",
+  "kind": "answerable"
+ },
+ {
+  "query": "隐式溶剂模型的数据集下载链接",
+  "expected": null,
+  "kind": "adversarial"
+ },
+ {
+  "query": "交换关联项的作用对象",
+  "expected": "SYN-02",
+  "kind": "answerable"
+ },
+ {
+  "query": "力场中键角项描述什么",
+  "expected": "SYN-04",
+  "kind": "answerable"
+ },
+ {
+  "query": "摄影夜景参数设置",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "基因治疗载体免疫原性",
+  "expected": null,
+  "kind": "near_unanswerable"
+ },
+ {
+  "query": "幼儿园学费多少",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "装修水电验收标准",
+  "expected": null,
+  "kind": "offtopic"
+ },
+ {
+  "query": "高铁学生票怎么买",
+  "expected": null,
+  "kind": "offtopic"
+ }
+]

@@ -1,0 +1,31 @@
+{
+  "method": "BM25+覆盖+句覆盖特征逻辑回归",
+  "cv_train": {
+    "acc": 0.721,
+    "precision": 0.86,
+    "recall": 0.659,
+    "F0.5": 0.811,
+    "TP": 333,
+    "FP": 54,
+    "FN": 172,
+    "TN": 250,
+    "fp_rate": 0.178,
+    "over_refusal": 0.341
+  },
+  "l2": 0.01,
+  "threshold_from_cv": 0.65,
+  "dev": {
+    "acc": 0.673,
+    "precision": 0.831,
+    "recall": 0.601,
+    "F0.5": 0.772,
+    "TP": 113,
+    "FP": 23,
+    "FN": 75,
+    "TN": 89,
+    "fp_rate": 0.205,
+    "over_refusal": 0.399
+  },
+  "dev_baseline_always_answer": 0.627,
+  "note": "dev首跑v1 0.700已看过，v2模型选择只用train CV，dev非全新未污染，如实披露"
+}

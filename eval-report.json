@@ -1,0 +1,35 @@
+{
+  "full": {
+    "n": 24,
+    "accuracy": 1.0,
+    "false_positive": 0,
+    "false_negative": 0,
+    "true_positive": 16,
+    "true_negative": 8,
+    "citation_verified": "16/16"
+  },
+  "ablation_no_gate": {
+    "n": 24,
+    "accuracy": 0.667,
+    "false_positive": 8,
+    "false_negative": 0,
+    "true_positive": 16,
+    "true_negative": 0,
+    "citation_verified": "24/24"
+  },
+  "ablation_no_synonyms": {
+    "n": 24,
+    "accuracy": 0.958,
+    "false_positive": 0,
+    "false_negative": 1,
+    "true_positive": 15,
+    "true_negative": 8,
+    "citation_verified": "15/15"
+  },
+  "retry": {
+    "vague_answered": 0,
+    "after_guided_rewrite_answered": 3,
+    "n": 3
+  },
+  "note": "合成标注集24条，仅验方法与相对收益，非真实文献性能"
+}

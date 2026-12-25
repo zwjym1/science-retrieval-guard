@@ -1,0 +1,60 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>无可靠来源 UX 演示（示意）</title>
+<style>
+body{font-family:system-ui;max-width:760px;margin:40px auto;padding:0 16px;line-height:1.6}
+.card{border:1px solid #ddd;border-radius:12px;padding:16px;margin:12px 0}
+.warn{background:#fff7e0;border-color:#e6c200}
+.chip{display:inline-block;border:1px solid #888;border-radius:999px;padding:4px 12px;margin:4px;cursor:pointer;background:#fff}
+.note{color:#666;font-size:14px}
+button{padding:8px 16px}input{width:70%;padding:8px}
+</style>
+<h1>科研检索 Agent</h1>
+<p class="note">⚠ UX 示意页：未接真实检索后端，下方为预置场景演示警告/重试交互；真实判定逻辑见 retrieval_guard.py 与 rag_v8.py，评测数字见 README。</p>
+<input id="q" value="这篇论文的售价是多少？">
+<button id="askBtn" type="button">提问</button>
+<button id="hitBtn" type="button">看有来源场景</button>
+<div id="out"></div>
+<script>
+const out = document.getElementById('out');
+const qInput = document.getElementById('q');
+function el(tag, text, cls) {
+  const n = document.createElement(tag);
+  if (text) n.textContent = text;
+  if (cls) n.className = cls;
+  return n;
+}
+function showWarn(q) {
+  out.replaceChildren();
+  const card = el('div', null, 'card warn');
+  card.appendChild(el('b', '⚠ 未找到可靠来源，我不会编造引用。'));
+  card.appendChild(el('p', '语料能支撑方法与结论，但没有「' + q + '」所问的侧面。引用：无（强制为空）。'));
+  ['加体系/方法名', '换标准术语', '加年份/期刊约束', '上传文献，只基于它回答'].forEach(function (t) {
+    const chip = el('button', t, 'chip');
+    chip.type = 'button';
+    chip.addEventListener('click', function () { retry(t); });
+    card.appendChild(chip);
+  });
+  card.appendChild(el('p', '「相关但不支撑」结果默认折叠并明确标注不支撑；拒答可反馈「其实有来源」回流标注（示意，无后端）。', 'note'));
+  out.appendChild(card);
+}
+function showHit() {
+  out.replaceChildren();
+  const card = el('div', null, 'card');
+  card.appendChild(el('b', '结论（带引用，示意）'));
+  card.appendChild(el('p', '只用摘录作答，逐句引用可点开核查原文；无引用句子不展示。'));
+  card.appendChild(el('p', '引用卡示意：标题 / 逐字摘录 / 分数。真实引用由 verify_citation 核验摘录逐字出自语料。'));
+  out.appendChild(card);
+}
+function ask() {
+  const q = qInput.value;
+  if (/售价|作者|期刊|基金|价格|多少钱/.test(q)) showWarn(q); else showHit();
+}
+function retry(t) {
+  qInput.value = '分子动力学恒温器如何控制温度？（' + t + '）';
+  showHit();
+}
+document.getElementById('askBtn').addEventListener('click', ask);
+document.getElementById('hitBtn').addEventListener('click', showHit);
+ask();
+</script>
